@@ -37,7 +37,7 @@
   "telephone": "+56964945901",
   "priceRange": "$$",
   "currenciesAccepted": "CLP",
-  "paymentAccepted": "Apple Pay, Google Pay, Tarjeta de débito, Tarjeta de crédito, Mercado Pago, Transferencia",
+  "paymentAccepted": "Tarjeta de débito, Tarjeta de crédito (Webpay vía Flow)",
   "address": {"@type": "PostalAddress", "addressLocality": "Paine", "addressRegion": "Región Metropolitana", "addressCountry": "CL"},
   "geo": {"@type": "GeoCoordinates", "latitude": -33.8079, "longitude": -70.7414},
   "areaServed": [
@@ -70,7 +70,7 @@
     {"@type": "Question", "name": "¿Pueden hacer una llave de auto si perdí todas las llaves en Paine?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Llaves Charli fabrica y programa una llave nueva en la mayoría de los modelos sin necesidad de la original, con atención en terreno en Paine y alrededores."}},
     {"@type": "Question", "name": "¿Llaves Charli va a domicilio?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Atiende en terreno en Paine, Buin, Hospital, Aculeo, Huelquén, Champa, Linderos, Alto Jahuel y sectores cercanos. Se coordina por WhatsApp al +56 9 6494 5901."}},
     {"@type": "Question", "name": "¿Cuánto cuesta un scanner automotriz en Paine?", "acceptedAnswer": {"@type": "Answer", "text": "El scanner automotriz profesional de Llaves Charli (Garage Charli) cuesta $18.000 y está disponible para Peugeot, Citroën, Nissan, Kia, MINI Cooper y Volkswagen. El diagnóstico y la reparación se cotizan después del escaneo, según el resultado."}},
-    {"@type": "Question", "name": "¿Qué medios de pago acepta Llaves Charli?", "acceptedAnswer": {"@type": "Answer", "text": "Apple Pay, Google Pay, tarjetas de débito y crédito, Mercado Pago y transferencia bancaria."}}
+    {"@type": "Question", "name": "¿Qué medios de pago acepta Llaves Charli?", "acceptedAnswer": {"@type": "Answer", "text": "Tarjetas de débito y crédito a través de Webpay (Flow). La reserva se paga online en el sitio y el resto se coordina por WhatsApp."}}
   ]
 }
 </script>
@@ -112,7 +112,7 @@
       <div class="hero-facts">
         <span><i></i>Atención en terreno</span>
         <span><i></i>Programación de chip y controles</span>
-        <span><i></i>Pago con Apple Pay y Google Pay</span>
+        <span><i></i>Pago online seguro con Webpay</span>
       </div>
     </div>
 
@@ -239,7 +239,7 @@
   <div class="wrap">
     <div class="head">
       <div><span class="kicker">Cotizar y pagar</span><h2 id="pay-title">Reserva tu visita en un minuto</h2></div>
-      <p class="muted">Completa los datos y paga el abono con Apple Pay, Google Pay, tarjeta, Mercado Pago o transferencia. El saldo se paga al terminar el trabajo.</p>
+      <p class="muted">Completa los datos y paga la reserva con tarjeta de débito o crédito a través de Flow. El saldo se paga al terminar el trabajo.</p>
     </div>
     <div class="checkout">
       <form class="tag" id="order" style="padding-top:38px">
@@ -274,10 +274,9 @@
         <div class="sum-total" id="s-total">$0</div>
         <p class="note" id="s-total-note">Abono de reserva. Se descuenta del total.</p>
         <div class="paybtns" id="paybtns">
+          <button class="pay" data-method="tarjeta" type="button" style="background:var(--accent);color:#fff;border-color:var(--accent)">Pagar con débito o crédito · Webpay</button>
           <button class="pay apple" data-method="apple" type="button" aria-label="Pagar con Apple Pay"><svg viewBox="0 0 17 20" fill="currentColor" aria-hidden="true"><path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.6 4.8 2 5.8 1.1 7.4c-1.8 3.2-.5 7.9 1.3 10.5.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.9-1.1-3-4.2zM11.5 3c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>Pay</button>
           <button class="pay google" data-method="google" type="button" aria-label="Pagar con Google Pay"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/></svg>Pay</button>
-          <button class="pay" data-method="tarjeta" type="button">Tarjeta de débito o crédito</button>
-          <button class="pay mp" data-method="mercadopago" type="button">Mercado Pago</button>
           <button class="pay" data-method="transferencia" type="button">Transferencia bancaria</button>
         </div>
         <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Pago procesado por <b id="s-prov">Flow</b>. No guardamos datos de tu tarjeta.</span></div>
@@ -308,7 +307,7 @@
       <details open><summary>¿Pueden hacer una llave si perdí todas las del auto?</summary><p>Sí. En la mayoría de los modelos fabricamos y programamos una llave nueva sin necesidad de la original. Envíanos marca, modelo y año por WhatsApp para confirmarlo.</p></details>
       <details><summary>¿Van a domicilio?</summary><p>Sí. Trabajamos en terreno en Paine, Buin, Hospital, Aculeo, Huelquén, Champa, Linderos, Alto Jahuel y sectores cercanos. Coordinamos la hora por WhatsApp.</p></details>
       <details><summary>¿Cuánto cuesta el scanner automotriz?</summary><p>El scanner cuesta <span data-price-of="scanner">$18.000</span> y está disponible para Peugeot, Citroën, Nissan, Kia, MINI Cooper y Volkswagen. El diagnóstico se entrega después del escaneo, según el resultado, y el trabajo que haga falta se cotiza aparte antes de hacerlo.</p></details>
-      <details><summary>¿Qué medios de pago aceptan?</summary><p>Apple Pay, Google Pay, tarjetas de débito y crédito, Mercado Pago y transferencia. Puedes pagar el abono online y el saldo al terminar el trabajo.</p></details>
+      <details><summary>¿Qué medios de pago aceptan?</summary><p>Tarjetas de débito y crédito a través de Webpay (Flow). Pagas la reserva online en este sitio y el saldo al terminar el trabajo.</p></details>
       <details><summary>¿Qué datos necesito para cotizar?</summary><p>Marca, modelo y año del vehículo, si tienes alguna llave y dónde está el auto. Con eso te damos precio y tiempo estimado.</p></details>
       <details><summary>¿Abren el auto sin dañarlo?</summary><p>Sí. Usamos herramientas de apertura profesional para no dañar puertas, vidrios ni cerraduras.</p></details>
     </div>

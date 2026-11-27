@@ -46,7 +46,7 @@ const views = {
       <div class="kpi"><b style="white-space:nowrap">${clp(total)}</b><span>Recaudado online</span></div>
     </div>
     <h3>Últimas solicitudes</h3>${table(recent, false)}
-    <p class="note" style="margin-top:14px">Modo de pagos: <b>${cfg.pagos.modoDemo ? 'Demo (simulado)' : 'Real · ' + esc(cfg.pagos.proveedor)}</b></p>`;
+    <p class="note" style="margin-top:14px">Modo de pagos: <b>${cfg.pagos.modoDemo ? 'Demo (simulado)' : 'Real · Flow (' + cfg.servicios.filter(x => x.linkPago).length + ' de ' + cfg.servicios.length + ' servicios con link)'}</b></p>`;
   },
   pedidos() {
     const o = store.get('lc_orders', []);
@@ -64,16 +64,13 @@ const views = {
   },
   pagos() {
     const p = cfg.pagos, t = p.transferencia;
-    return `<h2>Pagos</h2><p class="muted">Pega aquí los links de pago de tu pasarela. Con el modo demo activo, los botones simulan el pago para presentaciones.</p>
+    return `<h2>Pagos con Flow</h2><p class="muted">Crea en Flow un <b>Botón de pago</b> por cada monto y pega su link aquí. Si un servicio no tiene link, el cliente puede pedirlo por WhatsApp.</p>
     <div class="formgrid">
-      <label class="switch full" style="margin-bottom:16px"><input type="checkbox" id="demo" ${p.modoDemo ? 'checked' : ''}> Modo demo (pagos simulados)</label>
-      <div class="field full"><label for="prov">Pasarela principal</label>
-        <select id="prov">${['Flow', 'Klap Checkout', 'SumUp', 'Mercado Pago', 'Webpay (Transbank)', 'Getnet'].map(x => `<option ${x === p.proveedor ? 'selected' : ''}>${x}</option>`).join('')}</select></div>
-      <div class="field full"><label for="l-wallet">Link Apple Pay / Google Pay</label><input id="l-wallet" type="url" value="${esc(p.links.wallet)}" placeholder="https://… (Klap Checkout o link de pago SumUp)"></div>
-      <p class="help full">Pega aquí el link de pago o botón de pago de Flow.</p>
-      <div class="field"><label for="l-tarjeta">Link tarjeta débito/crédito</label><input id="l-tarjeta" type="url" value="${esc(p.links.tarjeta)}" placeholder="https://…"></div>
-      <div class="field"><label for="l-mp">Link Mercado Pago</label><input id="l-mp" type="url" value="${esc(p.links.mercadopago)}" placeholder="https://mpago.la/…"></div>
-      <h3 class="full" style="margin-top:14px">Datos para transferencia</h3>
+      <label class="switch full"><input type="checkbox" id="demo" ${p.modoDemo ? 'checked' : ''}> Modo demo (pagos simulados, solo para presentaciones)</label>
+      <label class="switch full" style="margin-bottom:16px"><input type="checkbox" id="flowpay" ${p.flowPay ? 'checked' : ''}> Mostrar Apple Pay y Google Pay (requiere Flow Pay activo en Flow)</label>
+      ${cfg.servicios.map((s, i) => `<div class="field full"><label for="lk-${i}">${esc(s.nombre)} · cobra ${esc(clp(s.precio && s.abono >= s.precio ? s.precio : s.abono))}</label><input id="lk-${i}" type="url" value="${esc(s.linkPago || '')}" placeholder="https://www.flow.cl/btn.php?token=…"></div>`).join('')}
+      <h3 class="full" style="margin-top:14px">Datos para transferencia (opcional)</h3>
+      <p class="help full">El botón de transferencia aparece en el sitio solo cuando completas el número de cuenta.</p>
       ${['titular', 'rut', 'banco', 'tipo', 'numero', 'email'].map(k => `<div class="field"><label for="t-${k}">${{ titular: 'Titular', rut: 'RUT', banco: 'Banco', tipo: 'Tipo de cuenta', numero: 'N° de cuenta', email: 'Email' }[k]}</label><input id="t-${k}" value="${esc(t[k])}"></div>`).join('')}
     </div><div class="bar"><button class="btn btn-accent" id="saveP">Guardar pagos</button></div>`;
   },
@@ -121,8 +118,8 @@ function render(tab) {
     save();
   };
   if (tab === 'pagos') $('#saveP').onclick = () => {
-    const p = cfg.pagos; p.modoDemo = $('#demo').checked; p.proveedor = $('#prov').value;
-    p.links = { wallet: $('#l-wallet').value.trim(), tarjeta: $('#l-tarjeta').value.trim(), mercadopago: $('#l-mp').value.trim() };
+    const p = cfg.pagos; p.modoDemo = $('#demo').checked; p.flowPay = $('#flowpay').checked; p.proveedor = 'Flow';
+    cfg.servicios.forEach((sv, i) => sv.linkPago = $('#lk-' + i).value.trim());
     ['titular', 'rut', 'banco', 'tipo', 'numero', 'email'].forEach(k => p.transferencia[k] = $('#t-' + k).value.trim());
     save();
   };

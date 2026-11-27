@@ -14,21 +14,17 @@ window.LC_DEFAULT_CONFIG = {
     comunas: ["Paine", "Hospital", "Champa", "Huelquén", "Pintué", "Aculeo", "Linderos", "Buin", "Alto Jahuel", "Maipo", "Angostura", "Mostazal", "San Bernardo", "Calera de Tango"]
   },
   servicios: [
-    { id: "duplicado", nombre: "Duplicado de llave con chip", precio: null, abono: 10000, visible: true },
-    { id: "perdida", nombre: "Llave perdida: fabricación y programación", precio: null, abono: 15000, visible: true },
-    { id: "control", nombre: "Control remoto y llave navaja", precio: null, abono: 10000, visible: true },
-    { id: "chapa", nombre: "Reparación de chapa de encendido", precio: null, abono: 10000, visible: true },
-    { id: "apertura", nombre: "Apertura de vehículo", precio: null, abono: 10000, visible: true },
-    { id: "scanner", nombre: "Scanner automotriz profesional", precio: 18000, abono: 18000, visible: true }
+    { id: "duplicado", nombre: "Duplicado de llave con chip", precio: null, abono: 10000, visible: true, linkPago: "" },
+    { id: "perdida", nombre: "Llave perdida: fabricación y programación", precio: null, abono: 15000, visible: true, linkPago: "" },
+    { id: "control", nombre: "Control remoto y llave navaja", precio: null, abono: 10000, visible: true, linkPago: "" },
+    { id: "chapa", nombre: "Reparación de chapa de encendido", precio: null, abono: 10000, visible: true, linkPago: "" },
+    { id: "apertura", nombre: "Apertura de vehículo", precio: null, abono: 10000, visible: true, linkPago: "" },
+    { id: "scanner", nombre: "Scanner automotriz profesional", precio: 18000, abono: 18000, visible: true, linkPago: "" }
   ],
   pagos: {
     modoDemo: false,
     proveedor: "Flow",
-    links: {
-      wallet: "",        // Link de pago con Apple Pay / Google Pay (Klap Checkout o SumUp)
-      tarjeta: "",       // Webpay / Klap / Flow: débito y crédito
-      mercadopago: ""    // Link de pago Mercado Pago
-    },
+    flowPay: false,   // Apple Pay / Google Pay (Flow Pay). Activar en Flow > Medios de pago
     transferencia: {
       banco: "Banco (completar en el panel)",
       tipo: "Cuenta vista / corriente",

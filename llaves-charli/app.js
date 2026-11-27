@@ -39,7 +39,8 @@ if (/^0*$/.test(cfg.pagos.transferencia.numero || '')) $('.pay[data-method=trans
 
 /* Ordenar billeteras según el dispositivo */
 const isApple = !!window.ApplePaySession || /iPhone|iPad|Macintosh/.test(navigator.userAgent);
-if (!isApple && /Android/.test(navigator.userAgent)) $('#paybtns').prepend($('.pay.google'));
+if (!cfg.pagos.flowPay) $$('.pay.apple,.pay.google').forEach(b => b.remove());
+else if (!isApple && /Android/.test(navigator.userAgent)) $('#paybtns').prepend($('.pay.google'));
 
 /* Toast */
 const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2600); };
@@ -97,8 +98,8 @@ const close = () => modal.classList.remove('open');
 modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('[data-close]')) close(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 const open = html => { sheet.className = 'sheet'; sheet.innerHTML = html; modal.classList.add('open'); sheet.querySelector('button,a')?.focus(); };
-const names = { apple: 'Apple Pay', google: 'Google Pay', tarjeta: 'Tarjeta', mercadopago: 'Mercado Pago', transferencia: 'Transferencia' };
-const linkFor = m => (m === 'apple' || m === 'google') ? cfg.pagos.links.wallet : cfg.pagos.links[m];
+const names = { apple: 'Apple Pay', google: 'Google Pay', tarjeta: 'Webpay', transferencia: 'Transferencia' };
+const linkFor = (m, serv) => serv?.linkPago || '';
 const success = (o) => {
   sheet.className = 'sheet';
   sheet.innerHTML = `<div class="center"><div class="check"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></div>
@@ -124,7 +125,7 @@ $$('#paybtns .pay').forEach(btn => btn.addEventListener('click', () => {
     return;
   }
 
-  const link = linkFor(m);
+  const link = linkFor(m, d.servicio);
   if (!cfg.pagos.modoDemo && link) {
     saveOrder(o);
     open(`${head}<h3 id="m-title">Pago seguro</h3><p class="muted">Te llevaremos a ${esc(cfg.pagos.proveedor)} para pagar ${esc(clp(amount))} con ${esc(names[m])}. Usa el código <b>${esc(o.id)}</b> como referencia.</p>
@@ -132,8 +133,8 @@ $$('#paybtns .pay').forEach(btn => btn.addEventListener('click', () => {
     return;
   }
   if (!cfg.pagos.modoDemo && !link) {
-    open(`${head}<h3 id="m-title">Medio no disponible</h3><p class="muted">Este medio de pago aún no está activo. Escríbenos y te enviamos un link de pago.</p>
-      <a class="btn btn-wa" style="width:100%" target="_blank" rel="noopener" href="${esc(wa(orderMsg(d)))}">Pedir link por WhatsApp</a>`);
+    open(`${head}<h3 id="m-title">Te enviamos el link de pago</h3><p class="muted">El pago online de este servicio se activa por WhatsApp: te mandamos el link seguro de Flow con el monto exacto.</p>
+      <a class="btn btn-wa" style="width:100%" target="_blank" rel="noopener" href="${esc(wa(orderMsg(d)))}">Pedir link de pago por WhatsApp</a>`);
     return;
   }
 
