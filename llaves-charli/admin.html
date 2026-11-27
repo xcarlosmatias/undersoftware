@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel · Llaves Charli</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.adm{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:calc(100vh - 66px)}
+.side{border-right:1px solid var(--line);padding:20px 14px;display:flex;flex-direction:column;gap:4px;background:var(--panel)}
+.side button{all:unset;cursor:pointer;padding:12px 14px;border-radius:10px;font-weight:600;font-size:15px;color:var(--muted);min-height:20px}
+.side button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.side button:focus-visible{outline:3px solid var(--accent)}
+.main{padding:clamp(20px,4vw,44px);max-width:1100px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:28px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.kpi b{display:block;font:800 30px/1.1 Archivo,sans-serif}
+.kpi span{font-size:14px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--muted);font-weight:600}
+td.num{text-align:right;white-space:nowrap}td b{white-space:nowrap}
+td select{min-height:38px;padding:6px 10px;font-size:14px}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.formgrid .full{grid-column:1/-1}
+.switch{display:flex;align-items:center;gap:12px;font-weight:600}
+.switch input{width:22px;height:22px;min-height:0}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.empty{padding:40px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:14px}
+.login{max-width:380px;margin:12vh auto;padding:0 16px}
+.help{font-size:13px;color:var(--muted);margin:-6px 0 12px}
+@media(max-width:820px){.adm{grid-template-columns:1fr}.side{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}.side button{white-space:nowrap}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.formgrid{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.5em;color:var(--muted)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="2" width="24" height="28" rx="8" fill="#ff5a1f"/><rect x="11" y="6" width="10" height="4" rx="2" fill="#121316"/><path d="M11 17h10M11 22h6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>Panel Llaves Charli</a>
+  <a class="btn btn-ghost" href="index.html" style="margin-left:auto">Ver sitio</a>
+  <button class="btn btn-ghost" id="logout" hidden>Salir</button>
+</div></header>
+
+<section class="login" id="login">
+  <form class="tag" id="loginf" style="padding-top:40px">
+    <h2>Administrador</h2>
+    <p class="muted">Ingresa el PIN del panel.</p>
+    <div class="field"><label for="pin">PIN</label><input id="pin" type="password" autocomplete="current-password" required></div>
+    <button class="btn btn-accent" style="width:100%">Entrar</button>
+    <p class="note" id="err" style="color:#d33" hidden>PIN incorrecto.</p>
+  </form>
+</section>
+
+<div class="adm" id="app" hidden>
+  <nav class="side" role="tablist" aria-label="Secciones">
+    <button role="tab" data-tab="resumen" aria-selected="true">Resumen</button>
+    <button role="tab" data-tab="pedidos">Pedidos y cotizaciones</button>
+    <button role="tab" data-tab="servicios">Servicios y precios</button>
+    <button role="tab" data-tab="pagos">Pagos</button>
+    <button role="tab" data-tab="negocio">Negocio</button>
+    <button role="tab" data-tab="publicar">Publicar cambios</button>
+  </nav>
+  <main class="main" id="view"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
