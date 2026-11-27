@@ -24,7 +24,7 @@ window.LC_DEFAULT_CONFIG = {
   pagos: {
     modoDemo: false,
     proveedor: "Flow",
-    flowPay: false,   // Apple Pay / Google Pay (Flow Pay). Activar en Flow > Medios de pago
+    flowPay: true,    // Apple Pay / Google Pay (Flow Pay). Activar en Flow > Medios de pago
     transferencia: {
       banco: "Banco (completar en el panel)",
       tipo: "Cuenta vista / corriente",

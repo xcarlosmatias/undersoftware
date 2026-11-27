@@ -22,7 +22,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,7 +37,7 @@
   "telephone": "+56964945901",
   "priceRange": "$$",
   "currenciesAccepted": "CLP",
-  "paymentAccepted": "Tarjeta de débito, Tarjeta de crédito (Webpay), Transferencia bancaria (Khipu, ETPay), Onepay, MACH, BCI, banca.me (vía Flow)",
+  "paymentAccepted": "Apple Pay, Google Pay, Tarjeta de débito, Tarjeta de crédito (Webpay), Transferencia bancaria (Khipu, ETPay), Onepay, MACH, BCI, banca.me (vía Flow)",
   "address": {"@type": "PostalAddress", "addressLocality": "Paine", "addressRegion": "Región Metropolitana", "addressCountry": "CL"},
   "geo": {"@type": "GeoCoordinates", "latitude": -33.8079, "longitude": -70.7414},
   "areaServed": [
@@ -70,7 +70,7 @@
     {"@type": "Question", "name": "¿Pueden hacer una llave de auto si perdí todas las llaves en Paine?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Llaves Charli fabrica y programa una llave nueva en la mayoría de los modelos sin necesidad de la original, con atención en terreno en Paine y alrededores."}},
     {"@type": "Question", "name": "¿Llaves Charli va a domicilio?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Atiende en terreno en Paine, Buin, Hospital, Aculeo, Huelquén, Champa, Linderos, Alto Jahuel y sectores cercanos. Se coordina por WhatsApp al +56 9 6494 5901."}},
     {"@type": "Question", "name": "¿Cuánto cuesta un scanner automotriz en Paine?", "acceptedAnswer": {"@type": "Answer", "text": "El scanner automotriz profesional de Llaves Charli (Garage Charli) cuesta $18.000 y está disponible para Peugeot, Citroën, Nissan, Kia, MINI Cooper y Volkswagen. El diagnóstico y la reparación se cotizan después del escaneo, según el resultado."}},
-    {"@type": "Question", "name": "¿Qué medios de pago acepta Llaves Charli?", "acceptedAnswer": {"@type": "Answer", "text": "A través de Flow: tarjetas de débito y crédito (Webpay), transferencia bancaria (Khipu o ETPay), Onepay, MACH o BCI y cuotas sin tarjeta con banca.me. La reserva se paga online en el sitio y el saldo al terminar el trabajo."}}
+    {"@type": "Question", "name": "¿Qué medios de pago acepta Llaves Charli?", "acceptedAnswer": {"@type": "Answer", "text": "A través de Flow: Apple Pay, Google Pay, tarjetas de débito y crédito (Webpay), transferencia bancaria (Khipu o ETPay), Onepay, MACH o BCI y cuotas sin tarjeta con banca.me. La reserva se paga online en el sitio y el saldo al terminar el trabajo."}}
   ]
 }
 </script>
@@ -112,7 +112,7 @@
       <div class="hero-facts">
         <span><i></i>Atención en terreno</span>
         <span><i></i>Programación de chip y controles</span>
-        <span><i></i>Pago online seguro con Flow</span>
+        <span><i></i>Apple Pay, Google Pay y Webpay</span>
       </div>
     </div>
 
@@ -239,7 +239,7 @@
   <div class="wrap">
     <div class="head">
       <div><span class="kicker">Cotizar y pagar</span><h2 id="pay-title">Reserva tu visita en un minuto</h2></div>
-      <p class="muted">Completa los datos y paga la reserva online con Flow: tarjeta de débito o crédito, transferencia, Onepay, MACH o cuotas sin tarjeta. El saldo se paga al terminar el trabajo.</p>
+      <p class="muted">Completa los datos y paga la reserva online con Flow: Apple Pay, Google Pay, tarjeta de débito o crédito, transferencia, Onepay, MACH o cuotas sin tarjeta. El saldo se paga al terminar el trabajo.</p>
     </div>
     <div class="checkout">
       <form class="tag" id="order" style="padding-top:38px">
@@ -279,7 +279,7 @@
           <button class="pay google" data-method="google" type="button" aria-label="Pagar con Google Pay"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z"/></svg>Pay</button>
           <button class="pay" data-method="transferencia" type="button">Transferencia bancaria</button>
         </div>
-        <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Webpay, transferencia, Onepay, MACH y más, procesado por <b id="s-prov">Flow</b>. No guardamos datos de tu tarjeta.</span></div>
+        <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Apple Pay, Google Pay, Webpay, transferencia y más, procesado por <b id="s-prov">Flow</b>. No guardamos datos de tu tarjeta.</span></div>
         <p class="note" id="demo-note" style="margin-top:10px"><span class="demo-pill">Modo demo</span> Los pagos se simulan hasta conectar la pasarela.</p>
       </aside>
     </div>
@@ -307,7 +307,7 @@
       <details open><summary>¿Pueden hacer una llave si perdí todas las del auto?</summary><p>Sí. En la mayoría de los modelos fabricamos y programamos una llave nueva sin necesidad de la original. Envíanos marca, modelo y año por WhatsApp para confirmarlo.</p></details>
       <details><summary>¿Van a domicilio?</summary><p>Sí. Trabajamos en terreno en Paine, Buin, Hospital, Aculeo, Huelquén, Champa, Linderos, Alto Jahuel y sectores cercanos. Coordinamos la hora por WhatsApp.</p></details>
       <details><summary>¿Cuánto cuesta el scanner automotriz?</summary><p>El scanner cuesta <span data-price-of="scanner">$18.000</span> y está disponible para Peugeot, Citroën, Nissan, Kia, MINI Cooper y Volkswagen. El diagnóstico se entrega después del escaneo, según el resultado, y el trabajo que haga falta se cotiza aparte antes de hacerlo.</p></details>
-      <details><summary>¿Qué medios de pago aceptan?</summary><p>Aceptamos pagos con Flow: tarjetas de débito y crédito (Webpay), transferencia bancaria (Khipu o ETPay), Onepay, MACH o BCI y cuotas sin tarjeta con banca.me. Pagas la reserva online en este sitio y el saldo al terminar el trabajo.</p></details>
+      <details><summary>¿Qué medios de pago aceptan?</summary><p>Aceptamos pagos con Flow: Apple Pay, Google Pay, tarjetas de débito y crédito (Webpay), transferencia bancaria (Khipu o ETPay), Onepay, MACH o BCI y cuotas sin tarjeta con banca.me. Pagas la reserva online en este sitio y el saldo al terminar el trabajo.</p></details>
       <details><summary>¿Qué datos necesito para cotizar?</summary><p>Marca, modelo y año del vehículo, si tienes alguna llave y dónde está el auto. Con eso te damos precio y tiempo estimado.</p></details>
       <details><summary>¿Abren el auto sin dañarlo?</summary><p>Sí. Usamos herramientas de apertura profesional para no dañar puertas, vidrios ni cerraduras.</p></details>
     </div>
@@ -348,7 +348,7 @@
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title"><div class="sheet" id="sheet"></div></div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="config.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="config.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
