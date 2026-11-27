@@ -14,12 +14,12 @@ window.LC_DEFAULT_CONFIG = {
     comunas: ["Paine", "Hospital", "Champa", "Huelquén", "Pintué", "Aculeo", "Linderos", "Buin", "Alto Jahuel", "Maipo", "Angostura", "Mostazal", "San Bernardo", "Calera de Tango"]
   },
   servicios: [
-    { id: "duplicado", nombre: "Duplicado de llave con chip", precio: null, abono: 10000, visible: true, linkPago: "" },
-    { id: "perdida", nombre: "Llave perdida: fabricación y programación", precio: null, abono: 15000, visible: true, linkPago: "" },
-    { id: "control", nombre: "Control remoto y llave navaja", precio: null, abono: 10000, visible: true, linkPago: "" },
-    { id: "chapa", nombre: "Reparación de chapa de encendido", precio: null, abono: 10000, visible: true, linkPago: "" },
-    { id: "apertura", nombre: "Apertura de vehículo", precio: null, abono: 10000, visible: true, linkPago: "" },
-    { id: "scanner", nombre: "Scanner automotriz profesional", precio: 18000, abono: 18000, visible: true, linkPago: "" }
+    { id: "duplicado", nombre: "Duplicado de llave con chip", precio: null, abono: 10000, visible: true, linkPago: "https://www.flow.cl/btn.php?token=gd02e996f9696f7c03a33bac6789c1d0f49cc9b3" },
+    { id: "perdida", nombre: "Llave perdida: fabricación y programación", precio: null, abono: 15000, visible: true, linkPago: "https://www.flow.cl/btn.php?token=gd02e996f9696f7c03a33bac6789c1d0f49cc9b3" },
+    { id: "control", nombre: "Control remoto y llave navaja", precio: null, abono: 10000, visible: true, linkPago: "https://www.flow.cl/btn.php?token=gd02e996f9696f7c03a33bac6789c1d0f49cc9b3" },
+    { id: "chapa", nombre: "Reparación de chapa de encendido", precio: null, abono: 10000, visible: true, linkPago: "https://www.flow.cl/btn.php?token=gd02e996f9696f7c03a33bac6789c1d0f49cc9b3" },
+    { id: "apertura", nombre: "Apertura de vehículo", precio: null, abono: 10000, visible: true, linkPago: "https://www.flow.cl/btn.php?token=gd02e996f9696f7c03a33bac6789c1d0f49cc9b3" },
+    { id: "scanner", nombre: "Scanner automotriz profesional", precio: 18000, abono: 18000, visible: true, linkPago: "https://www.flow.cl/btn.php?token=gd02e996f9696f7c03a33bac6789c1d0f49cc9b3" }
   ],
   pagos: {
     modoDemo: false,

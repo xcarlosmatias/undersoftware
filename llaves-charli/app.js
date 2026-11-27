@@ -128,8 +128,13 @@ $$('#paybtns .pay').forEach(btn => btn.addEventListener('click', () => {
   const link = linkFor(m, d.servicio);
   if (!cfg.pagos.modoDemo && link) {
     saveOrder(o);
-    open(`${head}<h3 id="m-title">Pago seguro</h3><p class="muted">Te llevaremos a ${esc(cfg.pagos.proveedor)} para pagar ${esc(clp(amount))} con ${esc(names[m])}. Usa el código <b>${esc(o.id)}</b> como referencia.</p>
-      <a class="btn btn-accent" style="width:100%" href="${esc(link)}" target="_blank" rel="noopener">Ir a pagar ${esc(clp(amount))}</a>`);
+    open(`${head}<h3 id="m-title">Pago seguro con Flow</h3><p class="muted">En la página de Flow completa así:</p>
+      <div class="sum-row"><span>Monto a pagar</span><b style="font-size:20px">${esc(clp(amount))}</b></div>
+      <div class="sum-row"><span>Observaciones</span><b>${esc(o.id)} · ${esc(o.vehiculo || '')}</b></div>
+      <p class="note" style="margin:12px 0 16px">Luego elige tu medio de pago: Webpay, transferencia, Onepay, MACH o banca.me.</p>
+      <div class="row2"><button class="btn btn-ghost" id="cpref" type="button">Copiar código</button><a class="btn btn-accent" href="${esc(link)}" target="_blank" rel="noopener">Ir a pagar</a></div>
+      <a class="btn btn-wa" style="width:100%;margin-top:10px" target="_blank" rel="noopener" href="${esc(wa(`Hola Charli, pagué ${clp(amount)} en Flow por la reserva ${o.id} (${o.servicio}). ${o.vehiculo}.`))}">Ya pagué: avisar por WhatsApp</a>`);
+    $('#cpref').onclick = () => navigator.clipboard?.writeText(`${o.id} ${o.vehiculo || ''}`.trim()).then(() => toast('Código copiado'), () => toast('Anota el código: ' + o.id));
     return;
   }
   if (!cfg.pagos.modoDemo && !link) {
