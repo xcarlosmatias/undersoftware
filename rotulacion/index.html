@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>undersoftware · Rotulación profesional con cintas ultra resistentes y QR · Santiago</title>
+  <meta name="description" content="Rotulamos lo que sea con máquina rotuladora profesional y cinta laminada ultra resistente (agua, sol, químicos y roce, hasta 24 mm), con códigos QR a medida. Para personas, hogares, pymes y data centers. Santiago, Chile." />
+  <meta name="theme-color" content="#FAF7F1" />
+  <link rel="canonical" href="https://undersoftware.cl/rotulacion/" />
+  <!-- Vista previa al compartir (WhatsApp, LinkedIn, etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://undersoftware.cl/rotulacion/" />
+  <meta property="og:title" content="undersoftware · Rotulamos lo que sea, con cintas que no se rinden" />
+  <meta property="og:description" content="Máquina rotuladora profesional, cinta laminada ultra resistente (agua, sol, químicos y roce, hasta 24 mm) y códigos QR a medida. Santiago, Chile." />
+  <meta property="og:image" content="https://undersoftware.cl/rotulacion/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 0C41 0 48 7 48 24S41 48 24 48 0 41 0 24 7 0 24 0Z' fill='%233461DB'/%3E%3Cpath d='M15.5 11v10.5a8.5 8.5 0 0 0 17 0V11' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3Crect x='13' y='36.5' width='22' height='5' rx='2.5' fill='%23FFC83D'/%3E%3C/svg%3E" />
+
+  <!-- Tema guardado (Color / Blanco y negro), antes de pintar -->
+  <script>
+    try { if (localStorage.getItem('us-theme') === 'mono') document.documentElement.dataset.theme = 'mono'; } catch (e) {}
+  </script>
+
+  <!-- ===================== Tipografías ===================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ===================== Tailwind CSS (CDN) ===================== -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Colores conectados a variables CSS para el modo Color / Blanco y negro
+    const v = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            sans: ['Figtree', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            paper: v('paper'), surface: v('surface'), ink: v('ink'), muted: v('muted'), line: v('line'),
+            brand: v('brand'), 'on-brand': v('on-brand'), 'brand-soft': v('brand-soft'),
+            accent: v('accent'), 'on-accent': v('on-accent'), 'accent-soft': v('accent-soft'),
+            coral: v('coral'), 'coral-soft': v('coral-soft'),
+            mint: v('mint'), 'mint-soft': v('mint-soft'),
+            wa: v('wa'),
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- ===================== Lucide Icons ===================== -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* ------------------------------------------------------------
+       PALETA (RGB). "color" por defecto; "mono" = blanco y negro.
+       ------------------------------------------------------------ */
+    :root {
+      --paper: 250 247 241; --surface: 255 255 255; --ink: 29 36 51; --muted: 92 100 118; --line: 231 225 213;
+      --brand: 52 97 219; --on-brand: 255 255 255; --brand-soft: 232 238 253;
+      --accent: 255 200 61; --on-accent: 29 36 51; --accent-soft: 255 244 214;
+      --coral: 226 92 66; --coral-soft: 255 233 225;
+      --mint: 30 150 100; --mint-soft: 226 245 235;
+      --wa: 37 211 102; --logo-us: 255 200 61;
+    }
+    html[data-theme="mono"] {
+      --paper: 255 255 255; --surface: 246 246 246; --ink: 17 17 17; --muted: 88 88 88; --line: 222 222 222;
+      --brand: 17 17 17; --on-brand: 255 255 255; --brand-soft: 238 238 238;
+      --accent: 17 17 17; --on-accent: 255 255 255; --accent-soft: 238 238 238;
+      --coral: 17 17 17; --coral-soft: 238 238 238;
+      --mint: 17 17 17; --mint-soft: 238 238 238;
+      --wa: 17 17 17; --logo-us: 255 255 255;
+    }
+    html[data-theme="mono"] .photo,
+    html[data-theme="mono"] .specimen { filter: grayscale(1) contrast(1.04); }
+    html, body { transition: background-color .3s ease, color .3s ease; }
+
+    /* Logo */
+    .mk-bg { fill: rgb(var(--brand)); } .mk-u { stroke: rgb(var(--on-brand)); } .mk-us { fill: rgb(var(--logo-us)); }
+
+    /* Cinta de rotuladora (títulos de sección) */
+    .tape {
+      display: inline-flex; align-items: center; gap: .55rem;
+      font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .72rem; font-weight: 600;
+      letter-spacing: .12em; text-transform: uppercase;
+      background: rgb(var(--accent)); color: rgb(var(--on-accent));
+      padding: .42rem .8rem; border-radius: 3px;
+      box-shadow: 0 1px 0 rgb(0 0 0 / .06), 0 4px 10px -6px rgb(0 0 0 / .35);
+      transform: rotate(-1.2deg);
+    }
+    .tape::before { content: ""; width: .45rem; height: .45rem; background: currentColor; border-radius: 1px; }
+
+    /* Etiqueta laminada: brillo + sombra (la posición la define cada elemento) */
+    .laminate::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+      background: linear-gradient(115deg, rgb(255 255 255 / .55) 0%, rgb(255 255 255 / 0) 32%, rgb(255 255 255 / 0) 70%, rgb(255 255 255 / .22) 100%);
+    }
+    .label-shadow { box-shadow: 0 1px 0 rgb(0 0 0 / .08), 0 10px 22px -10px rgb(0 0 0 / .45); }
+
+    /* Superficies de las muestras */
+    .surf-collar  { background: radial-gradient(circle at 70% 20%, #CFE7C9, #A9D1A0); }
+    .collar       { background: repeating-linear-gradient(90deg, #E2483B 0 10px, #CC3B30 10px 12px); }
+    .helmet       { background: radial-gradient(circle at 35% 30%, #FFE07A, #F2B705 55%, #C99400); }
+    .surf-kraft   { background: repeating-linear-gradient(100deg, #C9A26E 0 3px, #C29A64 3px 5px, #CDA772 5px 9px); }
+    .surf-suitcase{ background: repeating-linear-gradient(90deg, #2A7C86 0 26px, #236C75 26px 30px); }
+    .surf-glass   { background: linear-gradient(180deg, #CFE3EF 0%, #A9C7DA 62%, #39434C 62%, #2D353D 100%); }
+    .surf-gift    { background: repeating-linear-gradient(115deg, #C7A47A 0 4px, #BF9B70 4px 7px); }
+    .twine        { background: repeating-linear-gradient(45deg, #E2483B 0 5px, #fff 5px 10px); }
+    .surf-enamel  { background: linear-gradient(160deg, #FFFFFF, #E9EBEE); }
+    .surf-panel   { background: linear-gradient(160deg, #DCE0E5, #C3C9D0); }
+    .breaker      { background: linear-gradient(180deg, #F7F7F5, #DADBD7); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .12); }
+
+    /* Marquesina */
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    .marquee-track { animation: marquee 40s linear infinite; }
+
+    /* Aparición al hacer scroll */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+
+    /* Estados de botones (selector de tema, filtros, pestañas) */
+    .theme-switch button[aria-pressed="true"],
+    .chip[aria-pressed="true"],
+    .sim-tab[aria-selected="true"] { background: rgb(var(--ink)); color: rgb(var(--paper)); border-color: rgb(var(--ink)); }
+    .w-opt[aria-pressed="true"] { background: rgb(var(--ink)); color: rgb(var(--paper)); border-color: rgb(var(--ink)); }
+    .tape-opt[aria-pressed="true"] { border-color: rgb(var(--ink)); box-shadow: 0 0 0 2px rgb(var(--ink)); }
+
+    /* Pantalla del teléfono del simulador */
+    .screen { animation: screenIn .45s ease; }
+    @keyframes screenIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes scan { 0%,100% { top: 8%; } 50% { top: 88%; } }
+    .scanline { animation: scan 2.6s ease-in-out infinite; }
+
+    /* FAQ */
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-icon { transform: rotate(45deg); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track, .scanline, .screen { animation: none; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-paper font-sans text-ink antialiased selection:bg-accent selection:text-on-accent">
+
+  <!-- Código QR reutilizable (escaneable, lleva a undersoftware.cl) -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="qr-web" viewBox="0 0 27 27"><path stroke="currentColor" d="M1 1.5h7m5 0h1m2 0h1m2 0h7m-25 1h1m5 0h1m2 0h8m1 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m3 0h1m3 0h1m3 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m3 0h3m1 0h3m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h1m1 0h6m1 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m1 0h3m2 0h3m2 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-16 1h1m1 0h1m2 0h1m-15 1h1m2 0h1m1 0h2m1 0h2m1 0h4m1 0h2m1 0h1m-19 1h4m3 0h1m1 0h1m1 0h3m1 0h3m5 0h1m-25 1h2m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h2m2 0h1m2 0h2m-21 1h1m2 0h2m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m-21 1h2m2 0h5m2 0h3m1 0h5m1 0h1m1 0h2m-24 1h1m1 0h3m1 0h6m4 0h3m1 0h2m1 0h1m-25 1h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h3m1 0h1m1 0h1m-24 1h1m1 0h1m1 0h1m3 0h1m2 0h3m2 0h1m2 0h1m2 0h1m-24 1h2m1 0h4m1 0h1m2 0h2m1 0h1m1 0h7m-15 1h1m5 0h1m1 0h1m3 0h2m2 0h1m-25 1h7m3 0h1m1 0h2m1 0h2m1 0h1m1 0h2m1 0h2m-25 1h1m5 0h1m1 0h2m1 0h1m4 0h1m3 0h4m-24 1h1m1 0h3m1 0h1m4 0h4m1 0h6m1 0h1m-24 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m2 0h4m-23 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m4 0h2m1 0h1m1 0h1m-25 1h1m5 0h1m5 0h2m2 0h2m3 0h1m-22 1h7m1 0h1m2 0h3m1 0h5m3 0h2"/></symbol>
+  </svg>
+
+  <!-- =========================================================
+       NAVBAR
+       ========================================================= -->
+  <header id="navbar" class="fixed inset-x-0 top-0 z-50 border-b border-transparent bg-paper/85 backdrop-blur-md transition">
+    <nav class="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8" aria-label="Principal">
+      <a href="#inicio" class="group flex shrink-0 items-center gap-2.5" aria-label="undersoftware, ir al inicio">
+        <svg viewBox="0 0 48 48" class="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" aria-hidden="true">
+          <path class="mk-bg" d="M24 0C41 0 48 7 48 24S41 48 24 48 0 41 0 24 7 0 24 0Z"/>
+          <path class="mk-u" d="M15.5 11v10.5a8.5 8.5 0 0 0 17 0V11" fill="none" stroke-width="6" stroke-linecap="round"/>
+          <rect class="mk-us" x="13" y="36.5" width="22" height="5" rx="2.5"/>
+        </svg>
+        <span class="font-display text-[22px] leading-none tracking-[-0.035em]"><b class="font-extrabold">under</b><span class="font-medium text-ink/60">software</span></span>
+      </a>
+
+      <ul class="hidden items-center gap-7 text-[15px] font-medium text-ink/75 lg:flex">
+        <li><a href="#cinta" class="transition hover:text-ink">La cinta</a></li>
+        <li><a href="#disena" class="transition hover:text-ink">Diseña tu rótulo</a></li>
+        <li><a href="#ideas" class="transition hover:text-ink">Qué rotulamos</a></li>
+        <li><a href="#precios" class="transition hover:text-ink">Precios</a></li>
+        <li><a href="#empresas" class="transition hover:text-ink">Empresas</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2.5">
+        <div class="theme-switch hidden items-center rounded-full border border-line bg-surface p-1 text-xs font-semibold sm:inline-flex" role="group" aria-label="Modo de color">
+          <button type="button" data-theme-set="color" class="flex items-center gap-1.5 rounded-full px-2.5 py-1.5 transition" aria-pressed="true">
+            <span class="h-3 w-3 rounded-full" style="background:conic-gradient(#3461DB 0 33%,#FFC83D 0 66%,#E25C42 0)"></span>Color
+          </button>
+          <button type="button" data-theme-set="mono" class="flex items-center gap-1.5 rounded-full px-2.5 py-1.5 transition" aria-pressed="false">
+            <span class="h-3 w-3 rounded-full border border-current" style="background:linear-gradient(90deg,currentColor 50%,transparent 50%)"></span>B/N
+          </button>
+        </div>
+        <a data-wa="Hola undersoftware, quiero etiquetas con QR." href="#" target="_blank" rel="noopener"
+           class="hidden items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-paper transition hover:-translate-y-0.5 hover:bg-brand hover:text-on-brand md:inline-flex">
+          <i data-lucide="message-circle" class="h-4 w-4"></i> Pedir por WhatsApp
+        </a>
+        <button id="menuBtn" class="grid h-10 w-10 place-items-center rounded-full hover:bg-ink/5 lg:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <i data-lucide="menu" class="h-6 w-6"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="hidden border-t border-line bg-paper lg:hidden">
+      <ul class="space-y-1 px-4 py-4 text-base font-medium">
+        <li><a href="#cinta" class="block rounded-xl px-3 py-2.5 hover:bg-ink/5">La cinta</a></li>
+        <li><a href="#disena" class="block rounded-xl px-3 py-2.5 hover:bg-ink/5">Diseña tu rótulo</a></li>
+        <li><a href="#ideas" class="block rounded-xl px-3 py-2.5 hover:bg-ink/5">Qué rotulamos</a></li>
+        <li><a href="#precios" class="block rounded-xl px-3 py-2.5 hover:bg-ink/5">Precios</a></li>
+        <li><a href="#empresas" class="block rounded-xl px-3 py-2.5 hover:bg-ink/5">Empresas</a></li>
+        <li class="flex items-center justify-between px-3 pt-3">
+          <span class="text-sm text-muted">Ver la página en</span>
+          <div class="theme-switch inline-flex items-center rounded-full border border-line bg-surface p-1 text-xs font-semibold" role="group" aria-label="Modo de color">
+            <button type="button" data-theme-set="color" class="rounded-full px-3 py-1.5" aria-pressed="true">Color</button>
+            <button type="button" data-theme-set="mono" class="rounded-full px-3 py-1.5" aria-pressed="false">Blanco y negro</button>
+          </div>
+        </li>
+        <li class="pt-3">
+          <a data-wa="Hola undersoftware, quiero etiquetas con QR." href="#" target="_blank" rel="noopener"
+             class="flex items-center justify-center gap-2 rounded-full bg-ink px-4 py-3 font-semibold text-paper">
+            <i data-lucide="message-circle" class="h-5 w-5"></i> Pedir por WhatsApp
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO — máquina profesional + cintas ultra resistentes + QR
+         ========================================================= -->
+    <section id="inicio" class="relative overflow-hidden pb-24 pt-28 sm:pt-32 lg:pb-28 lg:pt-36">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+        <div class="lg:col-span-6">
+          <span class="tape">Rotulación profesional + QR · Santiago</span>
+          <h1 class="mt-6 font-display text-[2.5rem] font-bold leading-[1.04] tracking-[-0.03em] sm:text-[3.3rem] lg:text-[3.8rem]">
+            Rotulamos lo que sea, con
+            <span class="relative inline-block text-brand">cintas<svg class="absolute -bottom-1.5 left-0 h-3 w-full" viewBox="0 0 104 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 Q 12 1 22 7 T 42 7 T 62 7 T 82 7 T 102 6" fill="none" stroke="rgb(var(--accent))" stroke-width="4" stroke-linecap="round"/></svg></span>
+            que no se rinden.
+          </h1>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">
+            Imprimimos con <b class="font-semibold text-ink">máquina rotuladora profesional</b> sobre <b class="font-semibold text-ink">cinta laminada ultra resistente</b> —agua, sol, químicos y roce, hasta 24&nbsp;mm— y le sumamos un <b class="font-semibold text-ink">código QR</b> con la información que quieras. Para tu casa, tu mascota, tu negocio o tu data center.
+          </p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#disena" class="group inline-flex items-center justify-center gap-2 rounded-full bg-brand px-6 py-3.5 font-semibold text-on-brand shadow-[0_8px_20px_-8px_rgb(var(--brand)/.7)] transition hover:-translate-y-0.5">
+              <i data-lucide="pen-line" class="h-5 w-5"></i> Diseña tu rótulo
+              <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+            </a>
+            <a data-wa="Hola undersoftware, quiero cotizar rótulos." href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-ink/15 bg-surface px-6 py-3.5 font-semibold transition hover:-translate-y-0.5 hover:border-ink/40">
+              <i data-lucide="message-circle" class="h-5 w-5"></i> Cotizar por WhatsApp
+            </a>
+          </div>
+          <dl class="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-line pt-6">
+            <div><dt class="font-mono text-[11px] uppercase tracking-wider text-muted">Máquina</dt><dd class="mt-1 font-display text-lg font-semibold leading-tight">Térmica profesional</dd></div>
+            <div><dt class="font-mono text-[11px] uppercase tracking-wider text-muted">Cinta</dt><dd class="mt-1 font-display text-lg font-semibold leading-tight">Laminada 6–24 mm</dd></div>
+            <div><dt class="font-mono text-[11px] uppercase tracking-wider text-muted">Extra</dt><dd class="mt-1 font-display text-lg font-semibold leading-tight">QR a medida</dd></div>
+          </dl>
+        </div>
+
+        <!-- Foto de la rotuladora + cinta impresa saliendo -->
+        <div class="relative mx-auto w-full max-w-md lg:col-span-6 lg:max-w-none">
+          <div class="absolute inset-0 translate-x-2 translate-y-3 rotate-[2deg] rounded-[28px] bg-accent sm:translate-x-4 sm:translate-y-4 sm:rotate-[3deg]"></div>
+          <figure class="relative overflow-hidden rounded-[28px] bg-ink/10">
+            <img class="photo aspect-[5/4] w-full object-cover object-[70%_50%]"
+                 src="https://images.unsplash.com/photo-1785682117394-4c8d27afc12a?auto=format&fit=crop&w=1000&q=75"
+                 alt="Manos usando una máquina rotuladora profesional frente a un rack" />
+          </figure>
+
+          <!-- Cinta impresa -->
+          <div class="specimen absolute -bottom-10 -left-3 right-10 sm:-left-10 sm:right-16">
+            <div class="laminate label-shadow relative flex h-[88px] -rotate-[3deg] items-center gap-4 rounded-[4px] bg-[#FFD43B] px-4 text-[#111] sm:h-[100px]">
+              <svg class="h-16 w-16 shrink-0 rounded-sm bg-white p-0.5 sm:h-[76px] sm:w-[76px]"><use href="#qr-web"/></svg>
+              <div class="min-w-0 font-mono leading-tight">
+                <p class="truncate text-lg font-bold sm:text-2xl">TABLERO · LIVING</p>
+                <p class="truncate text-[11px] font-semibold sm:text-xs">Escanea: plano y contacto del eléctrico</p>
+              </div>
+              <span class="ml-auto hidden shrink-0 border-l border-dashed border-black/30 pl-3 font-mono text-[10px] font-semibold sm:block">24 mm</span>
+            </div>
+          </div>
+
+          <!-- Chip de resistencia -->
+          <div class="absolute -top-5 right-3 flex items-center gap-2 rounded-2xl bg-surface px-3.5 py-2.5 shadow-xl shadow-ink/10 sm:-right-5">
+            <span class="flex -space-x-1.5">
+              <span class="grid h-7 w-7 place-items-center rounded-full bg-brand-soft text-brand ring-2 ring-surface"><i data-lucide="droplets" class="h-3.5 w-3.5"></i></span>
+              <span class="grid h-7 w-7 place-items-center rounded-full bg-accent-soft text-ink ring-2 ring-surface"><i data-lucide="sun" class="h-3.5 w-3.5"></i></span>
+              <span class="grid h-7 w-7 place-items-center rounded-full bg-mint-soft text-mint ring-2 ring-surface"><i data-lucide="flask-conical" class="h-3.5 w-3.5"></i></span>
+              <span class="grid h-7 w-7 place-items-center rounded-full bg-coral-soft text-coral ring-2 ring-surface"><i data-lucide="hand" class="h-3.5 w-3.5"></i></span>
+            </span>
+            <span class="text-sm font-semibold leading-tight">Agua · sol ·<br>químicos · roce</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta en movimiento -->
+    <div class="overflow-hidden border-y border-ink/10 bg-accent py-3 text-on-accent" aria-hidden="true">
+      <div class="marquee-track flex w-max gap-10 whitespace-nowrap font-mono text-sm font-semibold uppercase tracking-[.14em]">
+        <span>Luna · si me pierdo, escanea</span><span>●</span><span>Caja 07 · cocina</span><span>●</span><span>Maleta · fam. Rojas</span><span>●</span><span>Casco · emergencia</span><span>●</span><span>Tablero · living</span><span>●</span><span>Llaves · depto 402</span><span>●</span><span>Regalo · dale play</span><span>●</span>
+        <span>Luna · si me pierdo, escanea</span><span>●</span><span>Caja 07 · cocina</span><span>●</span><span>Maleta · fam. Rojas</span><span>●</span><span>Casco · emergencia</span><span>●</span><span>Tablero · living</span><span>●</span><span>Llaves · depto 402</span><span>●</span><span>Regalo · dale play</span><span>●</span>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         LA CINTA: capas, resistencias, anchos
+         ========================================================= -->
+    <section id="cinta" class="scroll-mt-16 bg-surface py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-3xl">
+          <span class="tape">La cinta</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">No es un sticker. Es cinta laminada industrial.</h2>
+          <p class="mt-4 text-lg text-muted">La impresión queda protegida bajo una capa transparente. Por eso no se borra, no se corre y no se despega, ni en la intemperie ni en una sala de servidores.</p>
+        </div>
+
+        <div class="mt-14 grid items-center gap-12 lg:grid-cols-2">
+          <!-- Capas de la cinta (vista explotada) -->
+          <div class="reveal">
+            <div class="specimen relative mx-auto h-[360px] max-w-md [perspective:900px]">
+              <div class="absolute inset-0 [transform-style:preserve-3d] [transform:rotateX(58deg)_rotateZ(-28deg)]">
+                <div class="absolute left-[10%] top-[2%] h-[26%] w-[80%] rounded-md border border-white/70 bg-gradient-to-br from-white/80 to-sky-100/60 shadow-lg backdrop-blur-sm [transform:translateZ(150px)]"></div>
+                <div class="absolute left-[10%] top-[2%] flex h-[26%] w-[80%] items-center justify-center rounded-md font-mono text-2xl font-bold tracking-wider text-[#111] [transform:translateZ(100px)]">CAJA 07 · COCINA</div>
+                <div class="absolute left-[10%] top-[2%] h-[26%] w-[80%] rounded-md bg-[#FFD43B] shadow-lg [transform:translateZ(55px)]"></div>
+                <div class="absolute left-[10%] top-[2%] h-[26%] w-[80%] rounded-md bg-[repeating-linear-gradient(45deg,#E7E2D6_0_4px,#D8D2C3_4px_8px)] shadow-lg [transform:translateZ(10px)]"></div>
+                <div class="absolute left-[10%] top-[2%] h-[26%] w-[80%] rounded-md bg-[#EDEDED] shadow [transform:translateZ(-35px)]"></div>
+              </div>
+            </div>
+          </div>
+          <ol class="reveal space-y-3">
+            <li class="flex gap-4 rounded-2xl bg-paper p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ink font-mono text-xs font-bold text-paper">1</span><div><h3 class="font-semibold">Película protectora laminada</h3><p class="text-sm text-muted">Capa transparente que cubre la impresión: la protege del agua, el sol, los químicos y el roce.</p></div></li>
+            <li class="flex gap-4 rounded-2xl bg-paper p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ink font-mono text-xs font-bold text-paper">2</span><div><h3 class="font-semibold">Impresión térmica nítida</h3><p class="text-sm text-muted">Texto y QR de bordes limpios, que se leen al instante con cualquier celular.</p></div></li>
+            <li class="flex gap-4 rounded-2xl bg-paper p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ink font-mono text-xs font-bold text-paper">3</span><div><h3 class="font-semibold">Cinta base de color</h3><p class="text-sm text-muted">Blanca, amarilla, transparente o de color, para identificar de un vistazo.</p></div></li>
+            <li class="flex gap-4 rounded-2xl bg-paper p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ink font-mono text-xs font-bold text-paper">4</span><div><h3 class="font-semibold">Adhesivo industrial</h3><p class="text-sm text-muted">Pega firme en metal, plástico, vidrio, madera y superficies curvas.</p></div></li>
+          </ol>
+        </div>
+
+        <!-- Resistencias + anchos -->
+        <div class="mt-16 grid gap-6 lg:grid-cols-5">
+          <div class="reveal grid grid-cols-2 gap-3 lg:col-span-3">
+            <div class="rounded-3xl bg-brand-soft p-6"><i data-lucide="droplets" class="h-7 w-7 text-brand"></i><h3 class="mt-4 font-display text-lg font-semibold">Agua y humedad</h3><p class="mt-1 text-sm text-muted">Lluvia, lavado, baños y bodegas.</p></div>
+            <div class="rounded-3xl bg-accent-soft p-6"><i data-lucide="sun" class="h-7 w-7"></i><h3 class="mt-4 font-display text-lg font-semibold">Sol y rayos UV</h3><p class="mt-1 text-sm text-muted">No se destiñe con el verano.</p></div>
+            <div class="rounded-3xl bg-mint-soft p-6"><i data-lucide="flask-conical" class="h-7 w-7 text-mint"></i><h3 class="mt-4 font-display text-lg font-semibold">Químicos</h3><p class="mt-1 text-sm text-muted">Limpiadores, alcohol y grasa.</p></div>
+            <div class="rounded-3xl bg-coral-soft p-6"><i data-lucide="hand" class="h-7 w-7 text-coral"></i><h3 class="mt-4 font-display text-lg font-semibold">Roce y abrasión</h3><p class="mt-1 text-sm text-muted">Manos, herramientas y uso diario.</p></div>
+          </div>
+          <div class="reveal rounded-3xl bg-paper p-6 lg:col-span-2">
+            <h3 class="font-display text-lg font-semibold">Anchos de cinta</h3>
+            <p class="mt-1 text-sm text-muted">Del cable más delgado a la placa de un rack.</p>
+            <div class="specimen mt-6 space-y-3">
+              <div class="flex items-center gap-3"><span class="w-12 font-mono text-xs font-semibold">6 mm</span><div class="laminate label-shadow relative flex h-[12px] flex-1 items-center rounded-[2px] bg-white px-2 font-mono text-[7px] font-bold text-[#111]">CABLE HDMI</div></div>
+              <div class="flex items-center gap-3"><span class="w-12 font-mono text-xs font-semibold">9 mm</span><div class="laminate label-shadow relative flex h-[18px] flex-1 items-center rounded-[2px] bg-[#FFD43B] px-2 font-mono text-[10px] font-bold text-[#111]">LLAVE BODEGA</div></div>
+              <div class="flex items-center gap-3"><span class="w-12 font-mono text-xs font-semibold">12 mm</span><div class="laminate label-shadow relative flex h-[24px] flex-1 items-center rounded-[2px] bg-white px-2 font-mono text-[13px] font-bold text-[#111]">PP-A1-24</div></div>
+              <div class="flex items-center gap-3"><span class="w-12 font-mono text-xs font-semibold">18 mm</span><div class="laminate label-shadow relative flex h-[36px] flex-1 items-center gap-2 rounded-[2px] bg-[#2F6FDB] px-2 font-mono text-[16px] font-bold text-white"><svg class="h-7 w-7 shrink-0 rounded-[1px] bg-white text-[#111]"><use href="#qr-web"/></svg>LUNA 🐾</div></div>
+              <div class="flex items-center gap-3"><span class="w-12 font-mono text-xs font-semibold">24 mm</span><div class="laminate label-shadow relative flex h-[48px] flex-1 items-center gap-2 rounded-[2px] bg-white px-2 font-mono text-[20px] font-bold text-[#111]"><svg class="h-10 w-10 shrink-0"><use href="#qr-web"/></svg>RACK-04A</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DISEÑA TU RÓTULO (vista previa en vivo + generador de QR)
+         ========================================================= -->
+    <section id="disena" class="scroll-mt-16 py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-3xl">
+          <span class="tape">Diseña tu rótulo</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">Escríbelo, elige la cinta y genera tu QR</h2>
+          <p class="mt-4 text-lg text-muted">Así se verá impreso. El QR es real: puedes escanearlo desde la pantalla o descargarlo gratis.</p>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-12">
+          <!-- Vista previa -->
+          <div class="reveal min-w-0 lg:col-span-7 lg:order-2">
+            <div class="sticky top-24">
+              <div class="specimen relative overflow-hidden rounded-3xl bg-[#E9E4D8] [background-image:radial-gradient(rgb(0_0_0/.07)_1px,transparent_1px)] [background-size:16px_16px]">
+                <div class="flex min-h-[240px] items-center overflow-x-auto px-4 py-8 sm:min-h-[340px] sm:px-8">
+                  <!-- Máquina rotuladora -->
+                  <div class="relative z-10 flex h-[150px] w-[84px] shrink-0 flex-col rounded-[22px] bg-gradient-to-b from-[#2A3140] to-[#1A1F29] p-2.5 shadow-2xl shadow-black/30 sm:h-[220px] sm:w-[130px]">
+                    <div class="flex h-11 items-center overflow-hidden rounded-lg bg-[#B9D4A6] px-1.5 font-mono text-[9px] sm:px-2 sm:text-[11px] font-bold leading-tight text-[#1D2A14] shadow-inner sm:h-16"><span id="lcd" class="line-clamp-2 break-words">CAJA 07</span></div>
+                    <div class="mt-2.5 grid flex-1 grid-cols-5 gap-1">
+                      <span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span>
+                      <span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span>
+                      <span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-white/15"></span>
+                      <span class="col-span-2 rounded-[3px] bg-white/15"></span><span class="col-span-2 rounded-[3px] bg-white/15"></span><span class="rounded-[3px] bg-[#FFC83D]"></span>
+                    </div>
+                    <span class="absolute -right-1 top-1/2 h-16 w-2 -translate-y-1/2 rounded-r bg-black"></span>
+                  </div>
+                  <!-- Cinta que sale de la máquina -->
+                  <div class="-ml-1 overflow-hidden py-6 pr-2">
+                    <div id="tape" class="laminate label-shadow relative flex w-max items-center rounded-r-[4px]">
+                      <div id="tapeQr" class="shrink-0"></div>
+                      <div id="tapeText" class="font-mono leading-[1.05]">
+                        <p id="tapeL1" class="whitespace-nowrap font-bold"></p>
+                        <p id="tapeL2" class="whitespace-nowrap font-semibold"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2 border-t border-black/10 bg-white/40 px-5 py-3 font-mono text-[11px] font-semibold text-[#1D2433]/70 sm:px-8">
+                  <span id="tapeSpec">Negro sobre blanco · 18 mm</span>
+                  <span id="tapeSize">Vista a escala aprox.</span>
+                </div>
+              </div>
+              <p id="builderHint" class="mt-3 hidden rounded-xl bg-accent-soft px-4 py-2.5 text-sm"></p>
+              <div class="mt-4 flex flex-wrap gap-3">
+                <button id="dlPng" type="button" class="inline-flex items-center gap-2 rounded-full border-2 border-ink/15 bg-surface px-5 py-2.5 text-sm font-semibold transition hover:border-ink/40 disabled:opacity-40"><i data-lucide="download" class="h-4 w-4"></i> Descargar QR (PNG)</button>
+                <button id="dlSvg" type="button" class="inline-flex items-center gap-2 rounded-full border-2 border-ink/15 bg-surface px-5 py-2.5 text-sm font-semibold transition hover:border-ink/40 disabled:opacity-40"><i data-lucide="file-code-2" class="h-4 w-4"></i> Descargar QR (SVG)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controles -->
+          <form id="builder" class="reveal min-w-0 space-y-6 rounded-3xl bg-surface p-6 sm:p-8 lg:col-span-5 lg:order-1" onsubmit="return false">
+            <div>
+              <label for="bL1" class="mb-1.5 block text-sm font-semibold">Texto principal</label>
+              <input id="bL1" type="text" maxlength="28" value="CAJA 07 · COCINA" class="w-full rounded-xl border border-line bg-paper px-4 py-3 font-mono uppercase outline-none transition focus:border-brand focus:ring-4 focus:ring-brand/15" />
+            </div>
+            <div>
+              <label for="bL2" class="mb-1.5 block text-sm font-semibold">Segunda línea <span class="font-normal text-muted">(opcional, desde 12 mm)</span></label>
+              <input id="bL2" type="text" maxlength="40" value="Escanea: qué hay adentro" class="w-full rounded-xl border border-line bg-paper px-4 py-3 font-mono outline-none transition focus:border-brand focus:ring-4 focus:ring-brand/15" />
+            </div>
+
+            <fieldset>
+              <legend class="mb-2 text-sm font-semibold">Color de cinta</legend>
+              <div id="bColors" class="grid grid-cols-2 gap-2 sm:grid-cols-3"></div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="mb-2 text-sm font-semibold">Ancho de cinta</legend>
+              <div id="bWidths" class="flex flex-wrap gap-2"></div>
+            </fieldset>
+
+            <fieldset class="rounded-2xl bg-paper p-4">
+              <div class="flex items-center justify-between">
+                <legend class="text-sm font-semibold">Código QR</legend>
+                <label class="relative inline-flex cursor-pointer items-center">
+                  <input id="bQrOn" type="checkbox" class="peer sr-only" checked />
+                  <span class="h-6 w-11 rounded-full bg-line transition peer-checked:bg-brand"></span>
+                  <span class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition peer-checked:translate-x-5"></span>
+                  <span class="sr-only">Incluir código QR</span>
+                </label>
+              </div>
+              <div id="bQrFields" class="mt-4 space-y-3">
+                <select id="bQrType" class="w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" aria-label="Tipo de QR">
+                  <option value="web">Enlace web (ficha, carta, reseñas, video…)</option>
+                  <option value="wa">WhatsApp directo</option>
+                  <option value="wifi">Conexión WiFi</option>
+                  <option value="text">Texto (contenido de una caja, instrucciones…)</option>
+                </select>
+                <div data-qr="web"><input id="qWeb" type="url" value="https://undersoftware.cl" placeholder="https://…" class="w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" aria-label="Enlace" /></div>
+                <div data-qr="wa" class="hidden space-y-3">
+                  <input id="qWaNum" type="tel" placeholder="Número: +56 9 1234 5678" class="w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" aria-label="Número de WhatsApp" />
+                  <input id="qWaMsg" type="text" value="Hola, encontré algo tuyo" class="w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" aria-label="Mensaje predefinido" />
+                </div>
+                <div data-qr="wifi" class="hidden grid gap-3 sm:grid-cols-2">
+                  <input id="qSsid" type="text" placeholder="Nombre de la red" class="w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" aria-label="Nombre de la red WiFi" />
+                  <input id="qPass" type="text" placeholder="Clave" class="w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" aria-label="Clave WiFi" />
+                </div>
+                <div data-qr="text" class="hidden"><textarea id="qText" rows="3" class="w-full resize-y rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" aria-label="Texto del QR">Ollas (4), hervidor, individuales (6). Frágil: copas.</textarea></div>
+                <p class="text-xs text-muted">El QR se genera en tu navegador: lo que escribes aquí no se envía a ningún lado.</p>
+              </div>
+            </fieldset>
+
+            <div class="flex flex-wrap items-end gap-4">
+              <div>
+                <label for="bQty" class="mb-1.5 block text-sm font-semibold">Cantidad</label>
+                <input id="bQty" type="number" min="1" max="999" value="1" class="w-24 rounded-xl border border-line bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" />
+              </div>
+              <button id="bOrder" type="button" class="flex flex-1 items-center justify-center gap-2 rounded-full bg-ink px-6 py-3.5 font-semibold text-paper transition hover:-translate-y-0.5 hover:bg-brand hover:text-on-brand">
+                <i data-lucide="printer" class="h-5 w-5"></i> Pedir este rótulo
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         IDEAS
+         ========================================================= -->
+    <section id="ideas" class="scroll-mt-16 bg-surface py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col gap-8">
+          <div class="max-w-2xl">
+            <span class="tape">Qué rotulamos</span>
+            <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">Si se puede pegar, se puede rotular</h2>
+            <p class="mt-4 text-lg text-muted">Hogar, mascotas, viajes, negocio o regalos: la misma cinta ultra resistente, y cada rótulo con el QR que necesite.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar ideas">
+            <button type="button" class="chip rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold transition hover:border-ink/40" data-filter="all" aria-pressed="true">Todas</button>
+            <button type="button" class="chip rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold transition hover:border-ink/40" data-filter="seguridad" aria-pressed="false">Seguridad</button>
+            <button type="button" class="chip rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold transition hover:border-ink/40" data-filter="mascotas" aria-pressed="false">Mascotas</button>
+            <button type="button" class="chip rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold transition hover:border-ink/40" data-filter="hogar" aria-pressed="false">Hogar</button>
+            <button type="button" class="chip rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold transition hover:border-ink/40" data-filter="viajes" aria-pressed="false">Auto y viajes</button>
+            <button type="button" class="chip rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold transition hover:border-ink/40" data-filter="regalos" aria-pressed="false">Regalos</button>
+          </div>
+        </div>
+
+        <div id="ideasGrid" class="mt-12 grid gap-x-5 gap-y-9 sm:grid-cols-2 lg:grid-cols-4">
+
+          <!-- 1. Mascota -->
+          <article class="reveal group" data-cat="mascotas">
+            <div class="specimen surf-collar relative h-52 overflow-hidden rounded-2xl transition duration-300 group-hover:-translate-y-1">
+              <div class="collar absolute inset-x-0 top-[38%] h-9 -rotate-[8deg] shadow-md"></div>
+              <div class="laminate label-shadow absolute left-1/2 top-[40%] flex w-48 -translate-x-1/2 -rotate-[8deg] items-center gap-2.5 rounded-md bg-white p-2.5 text-[#1D2433]">
+                <svg class="h-12 w-12 shrink-0"><use href="#qr-web"/></svg>
+                <div class="leading-tight"><p class="font-display text-[16px] font-bold">Luna 🐾</p><p class="font-mono text-[10px] font-semibold">SI ME PIERDO,<br>ESCANEA</p></div>
+              </div>
+            </div>
+            <div class="mt-4 flex items-start justify-between gap-3">
+              <div><h3 class="font-display text-lg font-semibold">Placa QR para tu mascota</h3><p class="mt-1 text-sm text-muted">Quien la encuentre le escribe a su familia en un toque. Incluye vacunas y alergias si quieres.</p></div>
+            </div>
+            <a data-wa="Hola undersoftware, quiero una etiqueta QR para mi mascota." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+
+          <!-- 2. Casco ICE -->
+          <article class="reveal group" data-cat="seguridad">
+            <div class="specimen relative h-52 overflow-hidden rounded-2xl bg-[#EAF0F6] transition duration-300 group-hover:-translate-y-1">
+              <div class="helmet absolute -bottom-16 left-1/2 h-64 w-72 -translate-x-1/2 rounded-[50%]"></div>
+              <div class="laminate label-shadow absolute left-1/2 top-[48%] flex w-44 -translate-x-1/2 -translate-y-1/2 items-center gap-2.5 rounded-lg bg-white p-2.5 text-[#1D2433]">
+                <svg class="h-12 w-12 shrink-0"><use href="#qr-web"/></svg>
+                <div class="leading-tight">
+                  <p class="flex items-center gap-1 font-mono text-[12px] font-bold text-[#D93A2B]"><i data-lucide="plus" class="h-3.5 w-3.5 rounded-sm bg-[#D93A2B] text-white"></i>EMERGENCIA</p>
+                  <p class="mt-0.5 text-[10px]">Ficha médica y contactos</p>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4"><h3 class="font-display text-lg font-semibold">QR de emergencia (ICE)</h3><p class="mt-1 text-sm text-muted">Para casco de bici, moto o skate. Si te pasa algo, quien te ayude sabe a quién llamar y qué tener en cuenta.</p></div>
+            <a data-wa="Hola undersoftware, quiero un QR de emergencia (ICE) para mi casco." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+
+          <!-- 3. Mudanza -->
+          <article class="reveal group" data-cat="hogar">
+            <div class="specimen surf-kraft relative h-52 overflow-hidden rounded-2xl transition duration-300 group-hover:-translate-y-1">
+              <div class="absolute inset-x-0 top-0 h-10 bg-[#B9925E]/70"></div>
+              <div class="absolute left-1/2 top-0 h-10 w-24 -translate-x-1/2 bg-[#E9D9B8]/80"></div>
+              <div class="laminate label-shadow absolute left-1/2 top-[58%] flex w-52 -translate-x-1/2 -translate-y-1/2 items-center gap-2.5 rounded bg-white p-2.5 font-mono text-[#1D2433]">
+                <svg class="h-14 w-14 shrink-0"><use href="#qr-web"/></svg>
+                <div class="leading-tight"><p class="text-[10px] uppercase tracking-[.16em] opacity-60">Caja 07</p><p class="text-lg font-bold">COCINA</p><p class="text-[10px]">Escanea: qué hay adentro</p></div>
+              </div>
+            </div>
+            <div class="mt-4"><h3 class="font-display text-lg font-semibold">Mudanza sin cajas misteriosas</h3><p class="mt-1 text-sm text-muted">Cada caja con su lista y foto del contenido. Escaneas y sabes dónde quedó el hervidor, sin abrir nada.</p></div>
+            <a data-wa="Hola undersoftware, quiero etiquetas QR para mi mudanza." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+
+          <!-- 4. Regalo con video -->
+          <article class="reveal group" data-cat="regalos">
+            <div class="specimen surf-gift relative h-52 overflow-hidden rounded-2xl transition duration-300 group-hover:-translate-y-1">
+              <div class="twine absolute inset-y-0 left-[30%] w-2.5"></div>
+              <div class="twine absolute inset-x-0 top-[34%] h-2.5"></div>
+              <div class="laminate label-shadow absolute left-[52%] top-[52%] w-40 -translate-x-1/2 -translate-y-1/2 rotate-[6deg] rounded-lg bg-white p-3 text-center text-[#1D2433]">
+                <p class="font-display text-[15px] font-bold">Para ti, Sofi 🎄</p>
+                <div class="relative mx-auto mt-1.5 h-16 w-16">
+                  <svg class="h-16 w-16"><use href="#qr-web"/></svg>
+                  <span class="absolute -bottom-1 -right-2 grid h-6 w-6 place-items-center rounded-full bg-[#E2483B] text-white"><i data-lucide="play" class="h-3 w-3 fill-current"></i></span>
+                </div>
+                <p class="mt-1.5 text-[10px] leading-tight">Escanéame: tengo un video para ti</p>
+              </div>
+            </div>
+            <div class="mt-4"><h3 class="font-display text-lg font-semibold">Regalo con video-saludo</h3><p class="mt-1 text-sm text-muted">Graba un mensaje, lo dejamos dentro del QR y la etiqueta va en el regalo. Ideal para la familia que está lejos.</p></div>
+            <a data-wa="Hola undersoftware, quiero etiquetas de regalo con video-saludo." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+
+          <!-- 5. Auto -->
+          <article class="reveal group" data-cat="viajes">
+            <div class="specimen surf-glass relative h-52 overflow-hidden rounded-2xl transition duration-300 group-hover:-translate-y-1">
+              <div class="absolute left-[-10%] top-[-30%] h-[90%] w-[60%] rotate-[25deg] bg-white/25 blur-sm"></div>
+              <div class="laminate label-shadow absolute bottom-[42%] right-5 flex w-48 items-center gap-2.5 rounded-lg bg-white p-2.5 text-[#1D2433]">
+                <svg class="h-12 w-12 shrink-0"><use href="#qr-web"/></svg>
+                <div class="leading-tight"><p class="font-display text-[14px] font-bold">¿Te estoy bloqueando?</p><p class="text-[10px]">Escanea y me avisas al tiro.</p></div>
+              </div>
+            </div>
+            <div class="mt-4"><h3 class="font-display text-lg font-semibold">QR para el auto</h3><p class="mt-1 text-sm text-muted">Si quedaste mal estacionado o te pasa algo al auto, te avisan sin que tu número quede pegado en el vidrio.</p></div>
+            <a data-wa="Hola undersoftware, quiero un QR para mi auto." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+
+          <!-- 6. Maleta -->
+          <article class="reveal group" data-cat="viajes">
+            <div class="specimen surf-suitcase relative h-52 overflow-hidden rounded-2xl transition duration-300 group-hover:-translate-y-1">
+              <div class="absolute left-1/2 top-4 h-6 w-28 -translate-x-1/2 rounded-full border-[5px] border-[#1B4F56]"></div>
+              <div class="laminate label-shadow absolute left-1/2 top-[58%] flex w-52 -translate-x-1/2 -translate-y-1/2 items-center gap-2.5 rounded-md bg-white p-2.5 text-[#1D2433]">
+                <svg class="h-12 w-12 shrink-0"><use href="#qr-web"/></svg>
+                <div class="leading-tight"><p class="font-mono text-[10px] uppercase tracking-[.16em] opacity-60">Equipaje</p><p class="font-display text-[15px] font-bold">Familia Rojas</p><p class="text-[10px]">Escanea para devolverla</p></div>
+              </div>
+            </div>
+            <div class="mt-4"><h3 class="font-display text-lg font-semibold">Maletas que vuelven a casa</h3><p class="mt-1 text-sm text-muted">Para maletas, mochilas y bolsos de viaje. Sin tu dirección a la vista de todo el aeropuerto.</p></div>
+            <a data-wa="Hola undersoftware, quiero etiquetas QR para mis maletas." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+
+          <!-- 7. Electrodomésticos -->
+          <article class="reveal group" data-cat="hogar">
+            <div class="specimen surf-enamel relative h-52 overflow-hidden rounded-2xl transition duration-300 group-hover:-translate-y-1">
+              <div class="absolute inset-x-6 top-5 flex items-center gap-3 rounded-xl bg-[#D9DCE0] p-2.5">
+                <span class="h-7 w-7 rounded-full bg-gradient-to-br from-white to-[#B8BCC2] shadow"></span>
+                <span class="h-7 w-7 rounded-full bg-gradient-to-br from-white to-[#B8BCC2] shadow"></span>
+                <span class="ml-auto h-3 w-12 rounded bg-[#2E3640]"></span>
+              </div>
+              <div class="laminate label-shadow absolute bottom-6 left-1/2 flex w-52 -translate-x-1/2 items-center gap-2.5 rounded bg-white p-2.5 font-mono text-[#1D2433] ring-1 ring-black/5">
+                <svg class="h-12 w-12 shrink-0"><use href="#qr-web"/></svg>
+                <div class="leading-tight"><p class="text-[13px] font-bold">CALEFONT</p><p class="text-[10px]">Garantía · manual</p><p class="text-[10px]">Próx. mantención</p></div>
+              </div>
+            </div>
+            <div class="mt-4"><h3 class="font-display text-lg font-semibold">Garantía pegada al equipo</h3><p class="mt-1 text-sm text-muted">Calefont, lavadora, refri o notebook con su boleta, manual y fecha de mantención a un escaneo.</p></div>
+            <a data-wa="Hola undersoftware, quiero etiquetas QR para mis electrodomésticos." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+
+          <!-- 8. Tablero eléctrico de la casa -->
+          <article class="reveal group" data-cat="hogar seguridad">
+            <div class="specimen surf-panel relative h-52 overflow-hidden rounded-2xl transition duration-300 group-hover:-translate-y-1">
+              <div class="absolute inset-x-5 top-6 grid grid-cols-4 gap-2">
+                <div class="text-center"><div class="breaker mx-auto h-16 w-9 rounded-md p-1"><div class="h-5 rounded-sm bg-[#2E3640]"></div></div><div class="laminate relative mt-1.5 rounded-sm bg-white px-1 py-0.5 font-mono text-[9px] font-bold text-[#1D2433]">COCINA</div></div>
+                <div class="text-center"><div class="breaker mx-auto h-16 w-9 rounded-md p-1"><div class="h-5 rounded-sm bg-[#2E3640]"></div></div><div class="laminate relative mt-1.5 rounded-sm bg-white px-1 py-0.5 font-mono text-[9px] font-bold text-[#1D2433]">LIVING</div></div>
+                <div class="text-center"><div class="breaker mx-auto h-16 w-9 rounded-md p-1"><div class="h-5 rounded-sm bg-[#2E3640]"></div></div><div class="laminate relative mt-1.5 rounded-sm bg-white px-1 py-0.5 font-mono text-[9px] font-bold text-[#1D2433]">BAÑO</div></div>
+                <div class="text-center"><div class="breaker mx-auto h-16 w-9 rounded-md p-1"><div class="h-5 rounded-sm bg-[#2E3640]"></div></div><div class="laminate relative mt-1.5 rounded-sm bg-white px-1 py-0.5 font-mono text-[9px] font-bold text-[#1D2433]">DORM.</div></div>
+              </div>
+              <div class="laminate label-shadow absolute bottom-4 left-1/2 flex w-48 -translate-x-1/2 items-center gap-2 rounded bg-[#FFD43B] p-2 font-mono text-[#111]">
+                <svg class="h-10 w-10 shrink-0 rounded-sm bg-white"><use href="#qr-web"/></svg>
+                <p class="text-[10px] font-semibold leading-tight">Escanea: qué apagar si se corta la luz</p>
+              </div>
+            </div>
+            <div class="mt-4"><h3 class="font-display text-lg font-semibold">Tablero eléctrico de la casa</h3><p class="mt-1 text-sm text-muted">Cada automático con su nombre, y un QR con el plano y el contacto de tu eléctrico. Se acabó el “¿cuál era?”.</p></div>
+            <a data-wa="Hola undersoftware, quiero rotular el tablero eléctrico de mi casa." href="#" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">La quiero <i data-lucide="arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i></a>
+          </article>
+        </div>
+
+        <!-- Más ideas -->
+        <div class="reveal mt-16 rounded-3xl bg-paper p-6 sm:p-8">
+          <h3 class="font-display text-xl font-semibold">Y muchas más…</h3>
+          <ul id="moreIdeas" class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <li data-cat="hogar" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="key-round" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Llaves del depto o la casa.</b> <span class="text-muted">Si se pierden, vuelven; sin decir de qué puerta son.</span></span></li>
+            <li data-cat="seguridad" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="smile" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Pulsera “si me pierdo” para niños.</b> <span class="text-muted">Para paseos, playas y eventos: llama a su mamá o papá.</span></span></li>
+            <li data-cat="seguridad" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="heart-handshake" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Ficha para adultos mayores.</b> <span class="text-muted">En la billetera o el bastón: medicamentos y contacto familiar.</span></span></li>
+            <li data-cat="viajes" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="bike" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Bicicleta registrada.</b> <span class="text-muted">N° de serie y fotos para demostrar que es tuya si te la roban.</span></span></li>
+            <li data-cat="hogar" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="wifi" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">WiFi para las visitas.</b> <span class="text-muted">Se conectan solas, sin dictar la clave.</span></span></li>
+            <li data-cat="hogar" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="sprout" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Plantas con instrucciones.</b> <span class="text-muted">Riego y cuidados, por si alguien te las cuida en vacaciones.</span></span></li>
+            <li data-cat="hogar" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="snowflake" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Congelador y despensa.</b> <span class="text-muted">Qué hay y desde cuándo, para no botar comida.</span></span></li>
+            <li data-cat="hogar" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="cable" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Cables y cargadores.</b> <span class="text-muted">El del router, la tele y el notebook, cada uno con nombre.</span></span></li>
+            <li data-cat="regalos" class="flex items-start gap-3 rounded-2xl bg-surface p-4"><i data-lucide="party-popper" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i><span><b class="font-semibold">Matrimonios y cumpleaños.</b> <span class="text-muted">QR en la mesa para subir y ver las fotos de todos los invitados.</span></span></li>
+          </ul>
+          <p class="mt-6 text-sm text-muted">¿Se te ocurrió otra? <a data-wa="Hola undersoftware, tengo una idea de etiqueta QR: " href="#" target="_blank" rel="noopener" class="font-semibold text-brand underline underline-offset-4">Cuéntanos por WhatsApp</a> y la hacemos realidad.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SIMULADOR: ¿QUÉ VE QUIEN ESCANEA?
+         ========================================================= -->
+    <section id="como-se-ve" class="scroll-mt-16 py-24">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+        <div class="reveal">
+          <span class="tape">Códigos QR</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">Y el QR hace el resto</h2>
+          <p class="mt-4 text-lg text-muted">Un rótulo puede llevar un QR que abre una ficha, un WhatsApp, una red WiFi, un video o la lista de lo que hay en una caja. Elige un ejemplo y mira qué aparece en el celular.</p>
+          <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Ejemplos de escaneo">
+            <button type="button" role="tab" class="sim-tab flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5 text-sm font-semibold transition hover:border-ink/40" data-sim="mascota" aria-selected="true"><i data-lucide="paw-print" class="h-4 w-4"></i>Mascota</button>
+            <button type="button" role="tab" class="sim-tab flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5 text-sm font-semibold transition hover:border-ink/40" data-sim="casco" aria-selected="false"><i data-lucide="heart-pulse" class="h-4 w-4"></i>Casco</button>
+            <button type="button" role="tab" class="sim-tab flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5 text-sm font-semibold transition hover:border-ink/40" data-sim="auto" aria-selected="false"><i data-lucide="car" class="h-4 w-4"></i>Auto</button>
+            <button type="button" role="tab" class="sim-tab flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5 text-sm font-semibold transition hover:border-ink/40" data-sim="regalo" aria-selected="false"><i data-lucide="gift" class="h-4 w-4"></i>Regalo</button>
+            <button type="button" role="tab" class="sim-tab flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2.5 text-sm font-semibold transition hover:border-ink/40" data-sim="mudanza" aria-selected="false"><i data-lucide="package" class="h-4 w-4"></i>Mudanza</button>
+          </div>
+          <ul class="mt-8 space-y-3 text-[15px]">
+            <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-mint"></i>Se abre con la cámara de cualquier celular.</li>
+            <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-mint"></i>Tu número y tu dirección no van impresos en la etiqueta.</li>
+            <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-mint"></i>¿Cambiaste de teléfono? Actualizamos tu ficha y la etiqueta sigue sirviendo.</li>
+          </ul>
+        </div>
+
+        <!-- Teléfono -->
+        <div class="reveal relative mx-auto">
+          <div class="absolute -inset-6 -z-10 rotate-[-4deg] rounded-[60px] bg-brand-soft"></div>
+          <div class="relative w-[290px] rounded-[46px] bg-ink p-3 shadow-2xl shadow-ink/30 sm:w-[310px]">
+            <div class="absolute left-1/2 top-5 z-10 h-5 w-24 -translate-x-1/2 rounded-full bg-ink"></div>
+            <div class="relative h-[580px] overflow-hidden rounded-[36px] bg-paper">
+              <div class="scanline pointer-events-none absolute inset-x-6 z-10 h-0.5 rounded bg-brand/60 shadow-[0_0_12px_2px_rgb(var(--brand)/.35)]"></div>
+              <div class="flex items-center justify-between px-6 pb-2 pt-4 text-[11px] font-semibold"><span>9:41</span><span class="flex gap-1"><i data-lucide="signal" class="h-3.5 w-3.5"></i><i data-lucide="battery-full" class="h-3.5 w-3.5"></i></span></div>
+              <div class="mx-4 mt-3 flex items-center gap-2 rounded-full bg-surface px-3 py-1.5 font-mono text-[10px] text-muted"><i data-lucide="lock" class="h-3 w-3"></i>undersoftware.cl/q/…</div>
+
+              <!-- Mascota -->
+              <div class="screen px-5 pt-5" data-screen="mascota">
+                <div class="grid h-20 w-20 place-items-center rounded-full bg-accent-soft text-4xl">🐶</div>
+                <h4 class="mt-4 font-display text-2xl font-bold leading-tight">Hola, soy Luna</h4>
+                <p class="mt-1 text-sm text-muted">Me perdí y mi familia me está buscando. ¡Gracias por ayudarme!</p>
+                <a class="mt-5 flex items-center justify-center gap-2 rounded-2xl bg-wa py-3 text-sm font-semibold text-white"><i data-lucide="message-circle" class="h-4 w-4"></i>Escribir a mi familia</a>
+                <a class="mt-2 flex items-center justify-center gap-2 rounded-2xl bg-surface py-3 text-sm font-semibold"><i data-lucide="map-pin" class="h-4 w-4"></i>Enviar dónde me encontraste</a>
+                <div class="mt-5 grid grid-cols-2 gap-2 text-xs">
+                  <div class="rounded-xl bg-surface p-3"><p class="text-muted">Vacunas</p><p class="font-semibold">Al día</p></div>
+                  <div class="rounded-xl bg-surface p-3"><p class="text-muted">Alergias</p><p class="font-semibold">Ninguna</p></div>
+                </div>
+              </div>
+              <!-- Casco -->
+              <div class="screen hidden px-5 pt-5" data-screen="casco">
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-coral-soft px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-coral"><i data-lucide="plus" class="h-3 w-3"></i>Ficha de emergencia</span>
+                <h4 class="mt-4 font-display text-2xl font-bold leading-tight">Camila R.</h4>
+                <p class="text-sm text-muted">Ciclista · 34 años</p>
+                <div class="mt-4 grid grid-cols-2 gap-2 text-xs">
+                  <div class="rounded-xl bg-surface p-3"><p class="text-muted">Grupo sanguíneo</p><p class="text-lg font-bold">O+</p></div>
+                  <div class="rounded-xl bg-surface p-3"><p class="text-muted">Alergias</p><p class="font-semibold">Penicilina</p></div>
+                  <div class="col-span-2 rounded-xl bg-surface p-3"><p class="text-muted">Condición</p><p class="font-semibold">Asmática · usa inhalador</p></div>
+                </div>
+                <a class="mt-4 flex items-center justify-center gap-2 rounded-2xl bg-coral py-3 text-sm font-semibold text-white"><i data-lucide="phone" class="h-4 w-4"></i>Llamar a mamá</a>
+                <a class="mt-2 flex items-center justify-center gap-2 rounded-2xl bg-surface py-3 text-sm font-semibold"><i data-lucide="phone" class="h-4 w-4"></i>Llamar al 131 (SAMU)</a>
+              </div>
+              <!-- Auto -->
+              <div class="screen hidden px-5 pt-5" data-screen="auto">
+                <div class="grid h-20 w-20 place-items-center rounded-3xl bg-brand-soft text-brand"><i data-lucide="car" class="h-10 w-10"></i></div>
+                <h4 class="mt-4 font-display text-2xl font-bold leading-tight">¿Te estoy bloqueando?</h4>
+                <p class="mt-1 text-sm text-muted">Perdón por la molestia. Avísame y salgo lo antes posible.</p>
+                <a class="mt-5 flex items-center justify-center gap-2 rounded-2xl bg-wa py-3 text-sm font-semibold text-white"><i data-lucide="message-circle" class="h-4 w-4"></i>Avisarle al dueño</a>
+                <p class="mt-5 text-xs font-semibold text-muted">Mensajes rápidos</p>
+                <div class="mt-2 space-y-2 text-sm">
+                  <p class="rounded-xl bg-surface px-3 py-2">🚗 Me bloqueas la salida</p>
+                  <p class="rounded-xl bg-surface px-3 py-2">💡 Dejaste las luces encendidas</p>
+                  <p class="rounded-xl bg-surface px-3 py-2">⚠️ Le pasó algo a tu auto</p>
+                </div>
+              </div>
+              <!-- Regalo -->
+              <div class="screen hidden px-5 pt-5" data-screen="regalo">
+                <p class="font-mono text-[10px] uppercase tracking-wider text-muted">Para Sofía · del Tata</p>
+                <h4 class="mt-2 font-display text-2xl font-bold leading-tight">Feliz Navidad, mi niña 🎄</h4>
+                <div class="relative mt-4 grid aspect-[4/5] place-items-center overflow-hidden rounded-2xl bg-gradient-to-br from-coral/80 to-accent">
+                  <span class="grid h-16 w-16 place-items-center rounded-full bg-white/90 text-ink shadow-lg"><i data-lucide="play" class="ml-1 h-7 w-7 fill-current"></i></span>
+                  <span class="absolute bottom-3 left-3 rounded-full bg-black/40 px-2.5 py-1 font-mono text-[10px] text-white">0:42</span>
+                </div>
+                <p class="mt-3 text-center text-xs text-muted">Toca para ver tu video-saludo</p>
+              </div>
+              <!-- Mudanza -->
+              <div class="screen hidden px-5 pt-5" data-screen="mudanza">
+                <p class="font-mono text-[10px] uppercase tracking-wider text-muted">Caja 07 de 23</p>
+                <h4 class="mt-2 font-display text-2xl font-bold leading-tight">Cocina</h4>
+                <p class="text-sm text-muted">Va a: mueble alto, al lado del horno</p>
+                <div class="mt-4 h-24 rounded-2xl surf-kraft specimen"></div>
+                <ul class="mt-4 divide-y divide-line rounded-2xl bg-surface text-sm">
+                  <li class="flex justify-between px-3 py-2"><span>Ollas</span><span class="text-muted">4</span></li>
+                  <li class="flex justify-between px-3 py-2"><span>Hervidor</span><span class="text-muted">1</span></li>
+                  <li class="flex justify-between px-3 py-2"><span>Individuales</span><span class="text-muted">6</span></li>
+                  <li class="flex justify-between px-3 py-2"><span class="text-coral">Frágil: copas</span><span class="text-muted">8</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         NAVIDAD
+         ========================================================= -->
+    <section id="navidad" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="reveal grid overflow-hidden rounded-[32px] bg-coral-soft lg:grid-cols-2">
+        <figure class="relative min-h-[280px] bg-ink/10">
+          <img class="photo absolute inset-0 h-full w-full object-cover"
+               src="https://images.unsplash.com/photo-1652363039193-295108c9251b?auto=format&fit=crop&w=1000&q=75"
+               alt="Pareja abriendo regalos junto al árbol de Navidad" loading="lazy" />
+        </figure>
+        <div class="p-8 sm:p-12">
+          <span class="tape">Especial Navidad</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.4rem] sm:leading-[1.1]">Esta Navidad, regala un saludo que se escanea</h2>
+          <p class="mt-4 text-lg text-ink/75">Nos mandas un video o audio por WhatsApp, lo dejamos dentro de un QR y te enviamos etiquetas de regalo listas para pegar. Ideal para abuelos, familia que vive lejos o el amigo secreto de la oficina.</p>
+          <ul class="mt-6 space-y-2 text-[15px]">
+            <li class="flex gap-3"><i data-lucide="video" class="mt-0.5 h-5 w-5 shrink-0 text-coral"></i>Un video distinto para cada regalo</li>
+            <li class="flex gap-3"><i data-lucide="palette" class="mt-0.5 h-5 w-5 shrink-0 text-coral"></i>Con el nombre de quien lo recibe</li>
+            <li class="flex gap-3"><i data-lucide="clock" class="mt-0.5 h-5 w-5 shrink-0 text-coral"></i>Pídelas con tiempo para tenerlas antes del 24</li>
+          </ul>
+          <a data-wa="Hola undersoftware, quiero etiquetas de regalo con video-saludo para Navidad." href="#" target="_blank" rel="noopener"
+             class="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 font-semibold text-paper transition hover:-translate-y-0.5 hover:bg-coral hover:text-white">
+            <i data-lucide="gift" class="h-5 w-5"></i> Quiero etiquetas de regalo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CÓMO FUNCIONA
+         ========================================================= -->
+    <section id="como-funciona" class="scroll-mt-16 py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-2xl">
+          <span class="tape">Cómo funciona</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">De la idea al rótulo pegado</h2>
+        </div>
+        <div class="relative mt-14">
+          <div class="absolute left-0 right-0 top-6 hidden border-t-2 border-dashed border-ink/15 lg:block" aria-hidden="true"></div>
+          <ol class="relative grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+            <li class="reveal"><span class="relative grid h-12 w-12 place-items-center rounded-full bg-ink font-mono text-sm font-bold text-paper">01</span><h3 class="mt-5 font-display text-lg font-semibold">Nos dices qué rotular</h3><p class="mt-2 text-muted">Por WhatsApp o con el diseñador: textos, cantidades y el QR que necesitas.</p></li>
+            <li class="reveal"><span class="relative grid h-12 w-12 place-items-center rounded-full bg-ink font-mono text-sm font-bold text-paper">02</span><h3 class="mt-5 font-display text-lg font-semibold">Diseñamos texto y QR</h3><p class="mt-2 text-muted">Elegimos cinta y ancho según dónde va pegado, y te mostramos cómo queda antes de imprimir.</p></li>
+            <li class="reveal"><span class="relative grid h-12 w-12 place-items-center rounded-full bg-ink font-mono text-sm font-bold text-paper">03</span><h3 class="mt-5 font-display text-lg font-semibold">Imprimimos con máquina profesional</h3><p class="mt-2 text-muted">Impresión térmica sobre cinta laminada ultra resistente. Cada QR se prueba antes de entregar.</p></li>
+            <li class="reveal"><span class="relative grid h-12 w-12 place-items-center rounded-full bg-accent font-mono text-sm font-bold text-on-accent">04</span><h3 class="mt-5 font-display text-lg font-semibold">Te las entregamos… o las pegamos</h3><p class="mt-2 text-muted">Despacho en Santiago y regiones a convenir, o vamos con la máquina a tu casa u oficina.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ARMA TU PACK (configurador)
+         ========================================================= -->
+    <section id="arma-tu-pack" class="scroll-mt-16 bg-surface py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-2xl">
+          <span class="tape">Arma tu pack</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">Elige cuántas quieres de cada una</h2>
+          <p class="mt-4 text-lg text-muted">Te mostramos el pack que te conviene y nos mandas el pedido por WhatsApp con un toque.</p>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-12">
+          <ul id="packList" class="reveal grid gap-3 sm:grid-cols-2 lg:col-span-8"></ul>
+
+          <aside class="reveal lg:col-span-4">
+            <div class="sticky top-24 rounded-3xl bg-ink p-7 text-paper">
+              <p class="font-mono text-xs uppercase tracking-wider text-paper/60">Tu pack</p>
+              <p class="mt-3 flex items-baseline gap-2"><span id="packCount" class="font-display text-6xl font-bold">0</span><span class="text-paper/70">etiquetas</span></p>
+              <div class="mt-6 rounded-2xl bg-paper/10 p-4">
+                <p id="packName" class="font-display text-xl font-semibold">Elige al menos una</p>
+                <p id="packPrice" class="mt-1 text-paper/70">Suma etiquetas con los botones +</p>
+              </div>
+              <ul id="packSummary" class="mt-5 space-y-1.5 text-sm text-paper/80"></ul>
+              <button id="packSend" type="button" disabled
+                      class="mt-7 flex w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-3.5 font-semibold text-on-accent transition enabled:hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-40">
+                <i data-lucide="send" class="h-4 w-4"></i> Enviar mi pack por WhatsApp
+              </button>
+              <p class="mt-3 text-center text-xs text-paper/55">Precio referencial. Te confirmamos el total por WhatsApp.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         PRECIOS
+         ========================================================= -->
+    <section id="precios" class="scroll-mt-16 py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-2xl text-center">
+          <span class="tape">Precios referenciales</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">Packs y Precios</h2>
+          <p class="mt-4 text-muted">Valores en pesos chilenos. El precio final depende de la cantidad y el tamaño.</p>
+        </div>
+        <div class="mt-14 grid items-stretch gap-6 lg:grid-cols-3">
+          <div class="reveal flex flex-col rounded-3xl border border-line bg-surface p-8 transition duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-ink/5">
+            <h3 class="font-display text-xl font-semibold">Pack Personal</h3>
+            <p class="mt-1 text-sm text-muted">Para ti o para regalar.</p>
+            <p class="mt-6 flex items-baseline gap-1.5"><span class="text-sm text-muted">Desde</span><span class="font-display text-[2.6rem] font-bold tracking-tight">$5.990</span><span class="text-sm text-muted">CLP</span></p>
+            <ul class="mt-6 flex-1 space-y-3 text-[15px]">
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> 3 a 5 etiquetas laminadas</li>
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> Ficha digital configurada</li>
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> Texto + QR a tu medida</li>
+            </ul>
+            <a data-wa="Hola undersoftware, me interesa el Pack Personal (desde $5.990)." href="#" target="_blank" rel="noopener" class="mt-8 inline-flex items-center justify-center rounded-full border-2 border-ink/15 px-5 py-3 font-semibold transition hover:border-ink hover:bg-ink hover:text-paper">Pedir este pack</a>
+          </div>
+          <div class="reveal relative flex flex-col rounded-3xl bg-surface p-8 ring-2 ring-ink transition duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-ink/10">
+            <span class="tape absolute -top-3.5 left-8">Más pedido</span>
+            <h3 class="font-display text-xl font-semibold">Pack Familia y Hogar</h3>
+            <p class="mt-1 text-sm text-muted">Para toda la casa o una mudanza.</p>
+            <p class="mt-6 flex items-baseline gap-1.5"><span class="text-sm text-muted">Desde</span><span class="font-display text-[2.6rem] font-bold tracking-tight">$19.990</span><span class="text-sm text-muted">CLP</span></p>
+            <ul class="mt-6 flex-1 space-y-3 text-[15px]">
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> Hasta 20 etiquetas personalizadas</li>
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> Mezcla las ideas que quieras</li>
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> Cajas, tablero, electrodomésticos y más</li>
+            </ul>
+            <a data-wa="Hola undersoftware, me interesa el Pack Familia y Hogar (desde $19.990)." href="#" target="_blank" rel="noopener" class="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-ink px-5 py-3 font-semibold text-paper transition hover:bg-brand hover:text-on-brand">Pedir este pack <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          </div>
+          <div class="reveal flex flex-col rounded-3xl border border-line bg-surface p-8 transition duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-ink/5">
+            <h3 class="font-display text-xl font-semibold">Eventos y regalos</h3>
+            <p class="mt-1 text-sm text-muted">Navidad, matrimonios, cumpleaños.</p>
+            <p class="mt-6 font-display text-[2.6rem] font-bold tracking-tight">Cotiza</p>
+            <ul class="mt-6 flex-1 space-y-3 text-[15px]">
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> Etiquetas con video-saludo</li>
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> QR de fotos para invitados</li>
+              <li class="flex gap-3"><i data-lucide="check" class="h-5 w-5 shrink-0 text-mint"></i> Diseño con nombres y fecha</li>
+            </ul>
+            <a data-wa="Hola undersoftware, quiero cotizar etiquetas QR para un evento / regalos." href="#" target="_blank" rel="noopener" class="mt-8 inline-flex items-center justify-center rounded-full border-2 border-ink/15 px-5 py-3 font-semibold transition hover:border-ink hover:bg-ink hover:text-paper">Cotizar</a>
+          </div>
+        </div>
+        <p class="mt-8 text-center text-xs text-muted">Precios referenciales, sujetos a cambio. Despacho en Santiago y envíos a regiones a convenir.</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EMPRESAS (compacto)
+         ========================================================= -->
+    <section id="empresas" class="mx-auto max-w-7xl scroll-mt-16 px-4 pb-24 sm:px-6 lg:px-8">
+      <div class="reveal grid overflow-hidden rounded-[32px] bg-ink text-paper lg:grid-cols-5">
+        <div class="p-8 sm:p-12 lg:col-span-3">
+          <p class="font-mono text-xs uppercase tracking-wider text-paper/60">También para empresas</p>
+          <h2 class="mt-4 font-display text-3xl font-bold tracking-[-0.025em] sm:text-4xl">¿Tienes una oficina, local o data center?</h2>
+          <p class="mt-4 max-w-xl text-paper/70">Rotulamos cableado estructurado, racks, tableros e inventario, con QR conectados a tus planillas o sistemas.</p>
+          <ul class="mt-6 grid gap-2 text-[15px] sm:grid-cols-2">
+            <li class="flex gap-2"><i data-lucide="cable" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i>Cableado y fibra óptica</li>
+            <li class="flex gap-2"><i data-lucide="server" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i>Racks y tableros eléctricos</li>
+            <li class="flex gap-2"><i data-lucide="laptop" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i>Inventario de equipos</li>
+            <li class="flex gap-2"><i data-lucide="database" class="mt-0.5 h-5 w-5 shrink-0 text-accent"></i>QR desde Excel, base de datos o API</li>
+          </ul>
+          <a data-wa="Hola undersoftware, quiero cotizar rotulación para mi empresa." href="#" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-2 rounded-full bg-paper px-6 py-3.5 font-semibold text-ink transition hover:-translate-y-0.5 hover:bg-accent hover:text-on-accent">Cotizar para empresa <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+        <figure class="relative min-h-[260px] lg:col-span-2">
+          <img class="photo absolute inset-0 h-full w-full object-cover"
+               src="https://images.unsplash.com/photo-1785682117346-4b114502e9b8?auto=format&fit=crop&w=700&q=75"
+               alt="Técnico usando una rotuladora frente a un rack de comunicaciones" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PREGUNTAS FRECUENTES
+         ========================================================= -->
+    <section class="bg-surface py-24">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
+        <div class="reveal">
+          <span class="tape">Preguntas</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">Lo que más nos preguntan</h2>
+        </div>
+        <div class="reveal space-y-3 lg:col-span-2">
+          <details class="group rounded-2xl bg-paper p-5" open>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">¿Con qué imprimen?<i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 transition-transform"></i></summary>
+            <p class="mt-3 text-muted">Con una máquina rotuladora térmica profesional y cintas laminadas industriales, las mismas que se usan para rotular cableado en data centers. Nada de stickers de papel ni impresora de oficina.</p>
+          </details>
+          <details class="group rounded-2xl bg-paper p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">¿Se necesita una app para escanearla?<i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 transition-transform"></i></summary>
+            <p class="mt-3 text-muted">No. Se abre con la cámara de cualquier celular, como cualquier QR.</p>
+          </details>
+          <details class="group rounded-2xl bg-paper p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">¿Qué pasa si cambio de número?<i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 transition-transform"></i></summary>
+            <p class="mt-3 text-muted">Nos avisas y actualizamos tu ficha. La etiqueta que ya tienes pegada sigue funcionando.</p>
+          </details>
+          <details class="group rounded-2xl bg-paper p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">¿Aguanta la lluvia, el sol o el lavado?<i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 transition-transform"></i></summary>
+            <p class="mt-3 text-muted">Sí. Son etiquetas laminadas industriales, resistentes al agua, rayos UV, químicos y roce. Las mismas que usamos en salas de servidores.</p>
+          </details>
+          <details class="group rounded-2xl bg-paper p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">¿Puedo elegir colores y textos?<i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 transition-transform"></i></summary>
+            <p class="mt-3 text-muted">Sí. Eliges el texto corto que va impreso (por ejemplo, el nombre de tu mascota) y el color de la cinta según disponibilidad.</p>
+          </details>
+          <details class="group rounded-2xl bg-paper p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">¿Cómo las recibo?<i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 transition-transform"></i></summary>
+            <p class="mt-3 text-muted">Despacho en Santiago y envíos a regiones a convenir. Coordinamos todo por WhatsApp.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACTO
+         ========================================================= -->
+    <section id="contacto" class="scroll-mt-16 py-24">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-5 lg:px-8">
+        <div class="reveal lg:col-span-2">
+          <span class="tape">Contacto</span>
+          <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.025em] sm:text-[2.6rem] sm:leading-[1.1]">Cuéntanos qué quieres cuidar</h2>
+          <p class="mt-4 text-muted">Respondemos por WhatsApp. Si tienes una idea distinta, también.</p>
+          <a data-wa="Hola undersoftware, quiero etiquetas con QR." href="#" target="_blank" rel="noopener"
+             class="group mt-8 flex items-center gap-4 rounded-2xl bg-surface p-4 transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-ink/5">
+            <span class="grid h-12 w-12 place-items-center rounded-full bg-wa text-white"><i data-lucide="message-circle" class="h-6 w-6"></i></span>
+            <span><span class="block text-sm text-muted">WhatsApp</span><span class="font-display text-xl font-semibold">+56 9 7487 3037</span></span>
+            <i data-lucide="arrow-up-right" class="ml-auto h-5 w-5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"></i>
+          </a>
+          <ul class="mt-6 space-y-4">
+            <li class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-full bg-surface"><i data-lucide="mail" class="h-5 w-5"></i></span><a href="mailto:contacto@undersoftware.cl" class="hover:text-brand">contacto@undersoftware.cl</a></li>
+            <li class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-full bg-surface"><i data-lucide="map-pin" class="h-5 w-5"></i></span>Santiago, Región Metropolitana</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" novalidate class="reveal space-y-5 rounded-3xl bg-surface p-6 sm:p-8 lg:col-span-3">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="nombre" class="mb-1.5 block text-sm font-semibold">Nombre *</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej: Camila Rojas" class="w-full rounded-xl border border-line bg-paper px-4 py-3 outline-none transition placeholder:text-muted/70 focus:border-brand focus:ring-4 focus:ring-brand/15" />
+              <p class="field-error mt-1 hidden text-sm text-coral"></p>
+            </div>
+            <div>
+              <label for="servicio" class="mb-1.5 block text-sm font-semibold">¿Para qué la quieres? *</label>
+              <select id="servicio" name="servicio" class="w-full rounded-xl border border-line bg-paper px-4 py-3 outline-none transition focus:border-brand focus:ring-4 focus:ring-brand/15">
+                <option value="">Selecciona una opción</option>
+                <option>Mascota</option>
+                <option>Casco / emergencia (ICE)</option>
+                <option>Llaves, maleta u objetos perdidos</option>
+                <option>Auto</option>
+                <option>Mudanza o bodega</option>
+                <option>Hogar (tablero, electrodomésticos)</option>
+                <option>Regalos / Navidad / evento</option>
+                <option>Empresa o data center</option>
+                <option>Otra idea</option>
+              </select>
+              <p class="field-error mt-1 hidden text-sm text-coral"></p>
+            </div>
+          </div>
+          <div>
+            <label for="cantidad" class="mb-1.5 block text-sm font-semibold">¿Cuántas etiquetas, más o menos? *</label>
+            <input id="cantidad" name="cantidad" type="number" min="1" inputmode="numeric" placeholder="Ej: 4" class="w-full rounded-xl border border-line bg-paper px-4 py-3 outline-none transition placeholder:text-muted/70 focus:border-brand focus:ring-4 focus:ring-brand/15 sm:w-1/2" />
+            <p class="field-error mt-1 hidden text-sm text-coral"></p>
+          </div>
+          <div>
+            <label for="mensaje" class="mb-1.5 block text-sm font-semibold">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej: Quiero una placa para mi perrita Luna y dos etiquetas para los cascos de mis hijos." class="w-full resize-y rounded-xl border border-line bg-paper px-4 py-3 outline-none transition placeholder:text-muted/70 focus:border-brand focus:ring-4 focus:ring-brand/15"></textarea>
+            <p class="field-error mt-1 hidden text-sm text-coral"></p>
+          </div>
+          <button type="submit" class="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-ink px-6 py-3.5 font-semibold text-paper transition hover:-translate-y-0.5 hover:bg-brand hover:text-on-brand sm:w-auto">
+            Enviar por WhatsApp <i data-lucide="send" class="h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+          </button>
+          <p id="formOk" class="hidden rounded-xl bg-mint-soft px-4 py-3 text-sm font-medium text-mint" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="bg-ink text-paper/70">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4 lg:px-8">
+      <div class="md:col-span-2">
+        <a href="#inicio" class="flex items-center gap-2.5" aria-label="undersoftware">
+          <svg viewBox="0 0 48 48" class="h-9 w-9" aria-hidden="true">
+            <path class="mk-bg" d="M24 0C41 0 48 7 48 24S41 48 24 48 0 41 0 24 7 0 24 0Z" style="stroke:rgb(var(--paper) / .25); stroke-width:1"/>
+            <path class="mk-u" d="M15.5 11v10.5a8.5 8.5 0 0 0 17 0V11" fill="none" stroke-width="6" stroke-linecap="round"/>
+            <rect class="mk-us" x="13" y="36.5" width="22" height="5" rx="2.5"/>
+          </svg>
+          <span class="font-display text-[22px] leading-none tracking-[-0.035em] text-paper"><b class="font-extrabold">under</b><span class="font-medium text-paper/60">software</span></span>
+        </a>
+        <p class="mt-4 max-w-sm text-sm leading-relaxed">Rotulación profesional con cintas ultra resistentes y códigos QR. Para personas, hogares y empresas. Santiago.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold text-paper">Explora</h4>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="#cinta" class="hover:text-paper">La cinta</a></li>
+          <li><a href="#disena" class="hover:text-paper">Diseña tu rótulo</a></li>
+          <li><a href="#ideas" class="hover:text-paper">Qué rotulamos</a></li>
+          <li><a href="#arma-tu-pack" class="hover:text-paper">Arma tu pack</a></li>
+          <li><a href="#empresas" class="hover:text-paper">Empresas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-paper">Contacto</h4>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li>Santiago, Chile</li>
+          <li><a data-wa="Hola undersoftware, tengo una consulta." href="#" target="_blank" rel="noopener" class="hover:text-paper">+56 9 7487 3037</a></li>
+          <li><a href="mailto:contacto@undersoftware.cl" class="hover:text-paper">contacto@undersoftware.cl</a></li>
+          <li><a href="https://www.linkedin.com/in/xcarlosmatias/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-paper"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg> LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-paper/10">
+      <p class="mx-auto max-w-7xl px-4 py-6 text-xs sm:px-6 lg:px-8">© <span id="year"></span> undersoftware · undersoftware.cl · Fotos referenciales: Unsplash (D. Frantsev, A. Podilnyk, M. DeMoya, V. Lacoste).</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a data-wa="Hola undersoftware, quiero etiquetas con QR." href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"
+     class="fixed bottom-5 right-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-wa text-white shadow-lg shadow-ink/25 transition hover:scale-110 sm:bottom-7 sm:right-7">
+    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.35-.2-3.56.93.95-3.47-.23-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.43 9.45-9.43a9.43 9.43 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43m8.03-17.47A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.78.7 12.04c0 2 .52 3.95 1.52 5.67L.6 23.3l5.72-1.5a11.3 11.3 0 0 0 5.72 1.46h.01c6.25 0 11.34-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+  </a>
+
+  <!-- Generador de QR (qrcode-generator, licencia MIT) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script>
+    /* =========================================================
+       DISEÑA TU RÓTULO: vista previa de cinta + generador de QR
+       ========================================================= */
+    document.addEventListener('DOMContentLoaded', () => {
+      const $ = (id) => document.getElementById(id);
+      const TAPES = [
+        { id: 'blanco',       name: 'Negro sobre blanco',       bg: '#FFFFFF', fg: '#111111' },
+        { id: 'amarillo',     name: 'Negro sobre amarillo',     bg: '#FFD43B', fg: '#111111' },
+        { id: 'transparente', name: 'Negro sobre transparente', bg: 'rgba(255,255,255,.28)', fg: '#111111', clear: true },
+        { id: 'negro',        name: 'Blanco sobre negro',       bg: '#1A1A1A', fg: '#FFFFFF', dark: true },
+        { id: 'azul',         name: 'Blanco sobre azul',        bg: '#2F6FDB', fg: '#FFFFFF', dark: true },
+        { id: 'rojo',         name: 'Blanco sobre rojo',        bg: '#D93A2B', fg: '#FFFFFF', dark: true },
+      ];
+      const WIDTHS = [6, 9, 12, 18, 24];
+      const pxPerMm = () => (window.innerWidth < 640 ? 2.8 : 5); // escala de la vista previa (más chica en celular)
+      const state = { tape: 'blanco', mm: 18, matrix: null, data: '' };
+
+      // Botones de color
+      $('bColors').innerHTML = TAPES.map((t) => `
+        <button type="button" data-tape="${t.id}" aria-pressed="false"
+                class="tape-opt flex items-center gap-2 rounded-xl border border-line bg-paper px-2.5 py-2 text-left text-xs font-semibold transition hover:border-ink/40">
+          <span class="grid h-6 w-8 shrink-0 place-items-center rounded-[3px] border border-black/10 font-mono text-[10px] font-bold"
+                style="background:${t.clear ? 'repeating-conic-gradient(#ddd 0 25%,#fff 0 50%) 0 0/8px 8px' : t.bg};color:${t.fg}">Aa</span>
+          <span class="leading-tight">${t.name.replace(' sobre ', '<br>sobre ')}</span>
+        </button>`).join('');
+      // Botones de ancho
+      $('bWidths').innerHTML = WIDTHS.map((mm) => `
+        <button type="button" data-mm="${mm}" aria-pressed="false"
+                class="w-opt rounded-full border border-line bg-paper px-4 py-2 font-mono text-sm font-semibold transition hover:border-ink/40">${mm} mm</button>`).join('');
+
+      /* ---------- Datos del QR según el tipo ---------- */
+      const wifiEsc = (s) => s.replace(/([\\;,:"])/g, '\\$1');
+      const qrData = () => {
+        const type = $('bQrType').value;
+        if (type === 'web')  return $('qWeb').value.trim();
+        if (type === 'text') return $('qText').value.trim();
+        if (type === 'wa') {
+          const num = $('qWaNum').value.replace(/\D/g, '');
+          if (num.length < 8) return '';
+          const msg = $('qWaMsg').value.trim();
+          return `https://wa.me/${num}${msg ? '?text=' + encodeURIComponent(msg) : ''}`;
+        }
+        if (type === 'wifi') {
+          const ssid = $('qSsid').value.trim();
+          if (!ssid) return '';
+          const pass = $('qPass').value;
+          return pass ? `WIFI:T:WPA;S:${wifiEsc(ssid)};P:${wifiEsc(pass)};;` : `WIFI:T:nopass;S:${wifiEsc(ssid)};;`;
+        }
+        return '';
+      };
+
+      /* ---------- Generar la matriz del QR ---------- */
+      const makeMatrix = (data) => {
+        if (!data || !window.qrcode) return null;
+        qrcode.stringToBytes = qrcode.stringToBytesFuncs['UTF-8'];
+        const qr = qrcode(0, 'M');
+        qr.addData(data); qr.make();
+        const n = qr.getModuleCount();
+        return Array.from({ length: n }, (_, r) => Array.from({ length: n }, (_, c) => qr.isDark(r, c)));
+      };
+      const matrixToSvg = (m, color, bg, margin = 1) => {
+        const n = m.length, size = n + margin * 2;
+        let d = '';
+        m.forEach((row, r) => row.forEach((dark, c) => { if (dark) d += `M${c + margin} ${r + margin}h1v1h-1z`; }));
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges">` +
+               (bg ? `<rect width="${size}" height="${size}" fill="${bg}"/>` : '') +
+               `<path fill="${color}" d="${d}"/></svg>`;
+      };
+
+      /* ---------- Dibujar la cinta ---------- */
+      const tapeEl = $('tape');
+      const render = (animate) => {
+        const t = TAPES.find((x) => x.id === state.tape);
+        const h = state.mm * pxPerMm();
+        const pad = Math.round(h * 0.12);
+        const l1 = $('bL1').value.trim().toUpperCase() || 'TU TEXTO';
+        const allowL2 = state.mm >= 12;
+        const l2 = allowL2 ? $('bL2').value.trim() : '';
+        const qrOn = $('bQrOn').checked;
+        const qrAllowed = state.mm >= 12;
+        state.data = qrOn ? qrData() : '';
+        state.matrix = qrOn ? makeMatrix(state.data) : null;
+
+        // Estilos de la cinta
+        tapeEl.style.height = h + 'px';
+        tapeEl.style.padding = `0 ${Math.max(10, pad * 1.6)}px 0 ${pad}px`;
+        tapeEl.style.gap = pad + 'px';
+        tapeEl.style.background = t.bg;
+        tapeEl.style.color = t.fg;
+        tapeEl.style.border = t.clear ? '1px solid rgba(0,0,0,.12)' : '0';
+        tapeEl.style.backdropFilter = t.clear ? 'blur(1px)' : '';
+
+        // QR en la cinta
+        const qrBox = $('tapeQr');
+        if (qrOn && qrAllowed && state.matrix) {
+          const s = h - pad * 2;
+          qrBox.style.width = qrBox.style.height = s + 'px';
+          qrBox.innerHTML = matrixToSvg(state.matrix, t.fg, t.clear ? 'rgba(255,255,255,.85)' : null, 0);
+          qrBox.firstChild.setAttribute('width', s); qrBox.firstChild.setAttribute('height', s);
+          qrBox.hidden = false;
+        } else { qrBox.hidden = true; qrBox.innerHTML = ''; }
+
+        // Textos
+        $('tapeL1').textContent = l1;
+        $('tapeL2').textContent = l2;
+        $('tapeL2').hidden = !l2;
+        $('tapeL1').style.fontSize = (l2 ? h * 0.34 : h * 0.52) + 'px';
+        $('tapeL2').style.fontSize = Math.max(8, h * 0.17) + 'px';
+        $('tapeL2').style.marginTop = (h * 0.04) + 'px';
+        $('lcd').textContent = l1;
+
+        // Ficha técnica + tamaño aprox.
+        requestAnimationFrame(() => {
+          const lenMm = Math.round(tapeEl.offsetWidth / pxPerMm());
+          $('tapeSpec').textContent = `${t.name} · ${state.mm} mm`;
+          $('tapeSize').textContent = `≈ ${lenMm} × ${state.mm} mm`;
+        });
+
+        // Avisos
+        const hints = [];
+        if (qrOn && !qrAllowed) hints.push('El QR necesita cinta de 12 mm o más para leerse bien.');
+        if (qrOn && qrAllowed && !state.matrix) hints.push('Completa los datos del QR para generarlo.');
+        if (qrOn && qrAllowed && state.matrix && t.dark) hints.push('Tip: para QR recomendamos cinta clara (blanca o amarilla); algunos celulares leen mal el QR invertido.');
+        if (!allowL2 && $('bL2').value.trim()) hints.push('En 6 y 9 mm cabe una sola línea de texto.');
+        $('builderHint').textContent = hints.join(' ');
+        $('builderHint').classList.toggle('hidden', !hints.length);
+        $('dlPng').disabled = $('dlSvg').disabled = !state.matrix;
+
+        // Botones activos
+        document.querySelectorAll('.tape-opt').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tape === state.tape)));
+        document.querySelectorAll('.w-opt').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.mm) === state.mm)));
+        $('bQrFields').classList.toggle('opacity-40', !qrOn);
+
+        // Animación de "impresión"
+        if (animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          tapeEl.animate([{ transform: 'translateX(-100%)' }, { transform: 'translateX(0)' }],
+                         { duration: 900, easing: 'cubic-bezier(.2,.7,.2,1)' });
+        }
+      };
+
+      /* ---------- Eventos ---------- */
+      $('bColors').addEventListener('click', (e) => { const b = e.target.closest('[data-tape]'); if (b) { state.tape = b.dataset.tape; render(true); } });
+      $('bWidths').addEventListener('click', (e) => { const b = e.target.closest('[data-mm]'); if (b) { state.mm = Number(b.dataset.mm); render(true); } });
+      $('bQrType').addEventListener('change', () => {
+        document.querySelectorAll('[data-qr]').forEach((el) => el.classList.toggle('hidden', el.dataset.qr !== $('bQrType').value));
+        render(false);
+      });
+      ['bL1', 'bL2', 'qWeb', 'qWaNum', 'qWaMsg', 'qSsid', 'qPass', 'qText'].forEach((id) => $(id).addEventListener('input', () => render(false)));
+      $('bQrOn').addEventListener('change', () => render(false));
+
+      // Descargas
+      const download = (blob, name) => {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob); a.download = name;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      };
+      $('dlSvg').addEventListener('click', () => {
+        if (!state.matrix) return;
+        download(new Blob([matrixToSvg(state.matrix, '#000000', '#FFFFFF', 4)], { type: 'image/svg+xml' }), 'qr-undersoftware.svg');
+      });
+      $('dlPng').addEventListener('click', () => {
+        if (!state.matrix) return;
+        const n = state.matrix.length, margin = 4, scale = Math.ceil(1024 / (n + margin * 2));
+        const c = document.createElement('canvas');
+        c.width = c.height = (n + margin * 2) * scale;
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+        ctx.fillStyle = '#000';
+        state.matrix.forEach((row, r) => row.forEach((dark, col) => { if (dark) ctx.fillRect((col + margin) * scale, (r + margin) * scale, scale, scale); }));
+        c.toBlob((b) => download(b, 'qr-undersoftware.png'));
+      });
+
+      // Pedido por WhatsApp (la clave WiFi no se incluye en el mensaje)
+      $('bOrder').addEventListener('click', () => {
+        const t = TAPES.find((x) => x.id === state.tape);
+        const type = $('bQrType').value;
+        let qrLine = 'Sin QR';
+        if ($('bQrOn').checked) {
+          if (type === 'web')  qrLine = `Enlace web: ${$('qWeb').value.trim() || '(por definir)'}`;
+          if (type === 'wa')   qrLine = `WhatsApp: ${$('qWaNum').value.trim() || '(por definir)'}`;
+          if (type === 'wifi') qrLine = `WiFi, red "${$('qSsid').value.trim() || '(por definir)'}" (la clave te la paso por aquí)`;
+          if (type === 'text') qrLine = `Texto: ${$('qText').value.trim() || '(por definir)'}`;
+        }
+        const qty = Math.max(1, parseInt($('bQty').value, 10) || 1);
+        const text =
+          `Hola undersoftware 👋 Quiero este rótulo:\n` +
+          `• Texto: ${$('bL1').value.trim().toUpperCase() || '(por definir)'}\n` +
+          ($('bL2').value.trim() && state.mm >= 12 ? `• 2ª línea: ${$('bL2').value.trim()}\n` : '') +
+          `• Cinta: ${t.name}, ${state.mm} mm\n` +
+          `• QR: ${qrLine}\n` +
+          `• Cantidad: ${qty}`;
+        window.open(waLink(text), '_blank', 'noopener');
+      });
+
+      // Primera impresión cuando la sección entra en pantalla
+      render(false);
+      let lastSmall = window.innerWidth < 640;
+      window.addEventListener('resize', () => { const sm = window.innerWidth < 640; if (sm !== lastSmall) { lastSmall = sm; render(false); } });
+      const once = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) { render(true); once.disconnect(); }
+      }, { threshold: 0.3 });
+      once.observe(tapeEl);
+    });
+  </script>
+
+  <!-- =========================================================
+       SCRIPTS
+       ========================================================= -->
+  <script>
+    /* Número de WhatsApp en formato internacional, sin "+" ni espacios */
+    const WHATSAPP_NUMBER = '56974873037';
+    const waLink = (text) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+    /* Ítems del configurador "Arma tu pack" */
+    const PACK_ITEMS = [
+      { id: 'mascota',  label: 'Mascota',                  icon: 'paw-print' },
+      { id: 'casco',    label: 'Casco / emergencia (ICE)', icon: 'heart-pulse' },
+      { id: 'llaves',   label: 'Llaves',                   icon: 'key-round' },
+      { id: 'maleta',   label: 'Maleta o mochila',         icon: 'luggage' },
+      { id: 'auto',     label: 'Auto',                     icon: 'car' },
+      { id: 'mudanza',  label: 'Cajas de mudanza',         icon: 'package' },
+      { id: 'electro',  label: 'Electrodomésticos',        icon: 'refrigerator' },
+      { id: 'tablero',  label: 'Tablero eléctrico',        icon: 'zap' },
+      { id: 'regalo',   label: 'Regalo con video-saludo',  icon: 'gift' },
+      { id: 'otro',     label: 'Otra idea',                icon: 'sparkles' },
+    ];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      /* ---------- Configurador: construir la lista ---------- */
+      const packList = document.getElementById('packList');
+      packList.innerHTML = PACK_ITEMS.map((it) => `
+        <li class="flex items-center gap-3 rounded-2xl border border-line bg-paper p-3 pl-4">
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface text-brand"><i data-lucide="${it.icon}" class="h-5 w-5"></i></span>
+          <span class="flex-1 text-[15px] font-semibold">${it.label}</span>
+          <div class="flex items-center gap-1" data-item="${it.id}">
+            <button type="button" class="grid h-9 w-9 place-items-center rounded-full border border-line bg-surface transition hover:border-ink/40" data-step="-1" aria-label="Quitar una etiqueta de ${it.label}"><i data-lucide="minus" class="h-4 w-4"></i></button>
+            <output class="w-7 text-center font-mono font-bold" aria-live="polite">0</output>
+            <button type="button" class="grid h-9 w-9 place-items-center rounded-full bg-ink text-paper transition hover:bg-brand hover:text-on-brand" data-step="1" aria-label="Agregar una etiqueta de ${it.label}"><i data-lucide="plus" class="h-4 w-4"></i></button>
+          </div>
+        </li>`).join('');
+
+      if (window.lucide) lucide.createIcons();
+      document.getElementById('year').textContent = new Date().getFullYear();
+      document.querySelectorAll('[data-wa]').forEach((el) => { el.href = waLink(el.dataset.wa); });
+
+      /* ---------- Selector Color / Blanco y negro ---------- */
+      const applyTheme = (t) => {
+        if (t === 'mono') document.documentElement.dataset.theme = 'mono';
+        else delete document.documentElement.dataset.theme;
+        document.querySelectorAll('[data-theme-set]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeSet === t)));
+        try { localStorage.setItem('us-theme', t); } catch (e) {}
+      };
+      applyTheme(document.documentElement.dataset.theme === 'mono' ? 'mono' : 'color');
+      document.querySelectorAll('[data-theme-set]').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeSet)));
+
+      /* ---------- Menú móvil ---------- */
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      menuBtn.addEventListener('click', () => {
+        const open = mobileMenu.classList.toggle('hidden') === false;
+        menuBtn.setAttribute('aria-expanded', String(open));
+      });
+      mobileMenu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false');
+      }));
+
+      /* ---------- Borde del navbar al hacer scroll ---------- */
+      const navbar = document.getElementById('navbar');
+      const onScroll = () => navbar.classList.toggle('border-line', window.scrollY > 10);
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+      /* ---------- Aparición al entrar en pantalla ---------- */
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+      /* ---------- Filtro de ideas ---------- */
+      const chips = document.querySelectorAll('[data-filter]');
+      chips.forEach((chip) => chip.addEventListener('click', () => {
+        const f = chip.dataset.filter;
+        chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+        document.querySelectorAll('#ideasGrid [data-cat], #moreIdeas [data-cat]').forEach((card) => {
+          const cats = card.dataset.cat.split(' ');
+          card.classList.toggle('hidden', f !== 'all' && !cats.includes(f));
+        });
+      }));
+
+      /* ---------- Simulador de escaneo ---------- */
+      const tabs = document.querySelectorAll('.sim-tab');
+      tabs.forEach((tab) => tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+        document.querySelectorAll('[data-screen]').forEach((s) => {
+          const show = s.dataset.screen === tab.dataset.sim;
+          s.classList.toggle('hidden', !show);
+          if (show) { s.classList.remove('screen'); void s.offsetWidth; s.classList.add('screen'); } // reinicia la animación
+        });
+      }));
+
+      /* ---------- Configurador "Arma tu pack" ---------- */
+      const qty = Object.fromEntries(PACK_ITEMS.map((it) => [it.id, 0]));
+      const fmt = (n) => '$' + n.toLocaleString('es-CL');
+      const renderPack = () => {
+        const total = Object.values(qty).reduce((a, b) => a + b, 0);
+        document.getElementById('packCount').textContent = total;
+        const name = document.getElementById('packName');
+        const price = document.getElementById('packPrice');
+        if (total === 0)      { name.textContent = 'Elige al menos una'; price.textContent = 'Suma etiquetas con los botones +'; }
+        else if (total <= 5)  { name.textContent = 'Pack Personal';       price.textContent = `Desde ${fmt(5990)} CLP · 3 a 5 etiquetas`; }
+        else if (total <= 20) { name.textContent = 'Pack Familia y Hogar'; price.textContent = `Desde ${fmt(19990)} CLP · hasta 20 etiquetas`; }
+        else                  { name.textContent = 'Pack a medida';        price.textContent = 'Más de 20 etiquetas: te cotizamos'; }
+        document.getElementById('packSummary').innerHTML = PACK_ITEMS.filter((it) => qty[it.id] > 0)
+          .map((it) => `<li class="flex justify-between"><span>${it.label}</span><span class="font-mono">× ${qty[it.id]}</span></li>`).join('');
+        document.getElementById('packSend').disabled = total === 0;
+      };
+      packList.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-step]');
+        if (!btn) return;
+        const wrap = btn.closest('[data-item]');
+        const id = wrap.dataset.item;
+        qty[id] = Math.max(0, Math.min(99, qty[id] + Number(btn.dataset.step)));
+        wrap.querySelector('output').textContent = qty[id];
+        renderPack();
+      });
+      document.getElementById('packSend').addEventListener('click', () => {
+        const lines = PACK_ITEMS.filter((it) => qty[it.id] > 0).map((it) => `• ${it.label}: ${qty[it.id]}`);
+        const total = Object.values(qty).reduce((a, b) => a + b, 0);
+        const text = `Hola undersoftware 👋 Quiero armar este pack (${total} etiquetas):\n${lines.join('\n')}\n${document.getElementById('packName').textContent}`;
+        window.open(waLink(text), '_blank', 'noopener');
+      });
+      renderPack();
+
+      /* ---------- Formulario de contacto ---------- */
+      const form = document.getElementById('contactForm');
+      const okMsg = document.getElementById('formOk');
+      const setError = (input, msg) => {
+        const err = input.parentElement.querySelector('.field-error');
+        input.classList.toggle('!border-coral', !!msg);
+        input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+        if (err) { err.textContent = msg || ''; err.classList.toggle('hidden', !msg); }
+      };
+      const rules = {
+        nombre:   (v) => v.trim().length >= 2 || 'Escribe tu nombre (mínimo 2 letras).',
+        servicio: (v) => v !== '' || 'Elige para qué la quieres.',
+        cantidad: (v) => (Number(v) >= 1 && Number.isInteger(Number(v))) || 'Indica una cantidad válida (número entero mayor a 0).',
+        mensaje:  (v) => v.trim().length >= 10 || 'Cuéntanos un poco más (mínimo 10 caracteres).',
+      };
+      Object.keys(rules).forEach((name) => {
+        const input = form.elements[name];
+        input.addEventListener('blur', () => { const r = rules[name](input.value); setError(input, r === true ? '' : r); });
+      });
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        okMsg.classList.add('hidden');
+        let firstInvalid = null;
+        Object.keys(rules).forEach((name) => {
+          const input = form.elements[name];
+          const r = rules[name](input.value);
+          setError(input, r === true ? '' : r);
+          if (r !== true && !firstInvalid) firstInvalid = input;
+        });
+        if (firstInvalid) { firstInvalid.focus(); return; }
+        const d = Object.fromEntries(new FormData(form));
+        const text =
+          `Hola undersoftware 👋\n` +
+          `*Nombre:* ${d.nombre.trim()}\n` +
+          `*Para:* ${d.servicio}\n` +
+          `*Cantidad:* ${d.cantidad} etiquetas\n` +
+          `*Mensaje:* ${d.mensaje.trim()}`;
+        window.open(waLink(text), '_blank', 'noopener');
+        okMsg.textContent = '¡Listo! Abrimos WhatsApp con tu mensaje. Si no se abrió, escríbenos a contacto@undersoftware.cl.';
+        okMsg.classList.remove('hidden');
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>
